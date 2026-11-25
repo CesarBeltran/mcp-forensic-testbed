@@ -1,0 +1,4202 @@
+[
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "19ca90517e80de9c42cbd3a2b179ce87"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "935f8682350f18a313ddd2684c6c8205"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d7dc703c6acb90b6e503a1a51f31c7fd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "86c9b87ffc8323b7c8ad114b2a8e09bd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7f0fde0a67f1261c26e6aea84353bdf6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e2b30525ae2cc8ec91080f0803e28ab3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1a27eaee207b2bab8b3638c84819f5f3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c4a4746a9aeb4a194660a508d525eb86"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "07c311bb38bbd09ba2e5143724f6fadb"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "070a9a6f45ea2f14e67eecbdf37a6601"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "52540188dc33cd6e21051d1f483ac938"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e8b125e907037a166fe4d7f3aecf2035"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c87dd3d1ee49da340bb0751044beaba3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "91671ef51d92d05780369a8958dfa765"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cd7d3815fabe1e4a6ac9b95a36e15eb2"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7b72a750e91682c54d53bfb3c4c3b6a4"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f2a18b2fbb64045e1c4482b867379524"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bbbb67ab4cc0e037b2a38c9f29f4c159"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "217e94855e7ca4c4c397638cf1d5b384"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b4c5e4bdda82d5b17d9a166e71ce723e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7268ce3e2eaf18aaa66b36c2e8f8eb48"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "29a19cb35c1840229b5f9a1428a76fa2"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "abae96e893908fd2c1a0f63992a020cf"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e9933bf485f9e64086d34bb1f202556c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e65973233f30701588fdc19e1a406445"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9dc8afb43e4f7b8c7dfe4a1d6e934bb2"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "497250021c99a6e9d8c0efd8fa3c5261"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7ccf9eaacba22ab70c30666cb828a10b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8d4e9242cd394a4b245ea4c9cb4ad449"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fd4da9b9d3fca21ce581737121c357de"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ff2002f1c6a27952bb45ab8afbc3c062"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "74a7d6848c817e32b266c71a982c4102"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1e737fb2e139c7e1a218718c3491556a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "73cc6ac9ee067b38b35f419bd9ad5aba"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "74204957865ad367bba129e7c8c41ffb"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e4622706c584e8dfeb1e1649964d82d1"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "926de95ee8d00fb2a9b942b2c761c346"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ea710c9266ae10a068a861a6de11327d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d4b6d3e70093dad5882d0bf32ff5ef5a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8bcc52a76982c1e23d25baaca8bcdf13"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5101219cca2669f03880bc1848b6860f"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c902da2ef77fadd717ff215c8730087a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1363d3ef40ae2eaccdb7e93faa556490"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c7fee9ea4c3fe29cce85e52e704b1d2a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d94607171523e224577aa5a062061f99"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8b4e61a7153030f57851f3159091b60b"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e19396b7d69dd95702a82cfeade8fa00"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bb4441c3d8d2b04eb653912211725413"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "59a34e1f4a8bbed433a3b161ae3a7d94"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8c1f8ff319ed49e6f5e9e3319c4cb590"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bcf5ecbed6ef458ffa1b4b0ddae77ef6"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "753d4239fd7ff0e82b717d4a02fe2ef8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d16257a70c05bf48ee270d5cf889c499"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "57008b9a252b69d0f5c2767280e3330f"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2570d8ad10ee86a96a9d0eba2a801a17"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "13df2e08f1abd664ba20c3d50abc4d62"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fa7d5ebf352255d909d4781d06d3b80c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e4c1225ea69d44b12cc2858a470b0e12"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "eb9872f56fc924fc8e7bdc99ddd04e2c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-2024-08-06",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cbcfdb88dee11aca82e18190499504c5"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "20ad8f53ccb0a5db0925788372c70b93"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cd03751ddeb4bf4885425a8c8db14fae"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2a8060bc5fcb05dda1c4d358aca2fcf0"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9200c1c14f838e122e228f868838feec"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "92c9974e348f6f98b13e705a501b4a89"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2dd258be242e96b11cd9885ad236a3eb"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d50866efe46574a8a1f492f6b2035f77"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d4b4b3701e2ac693a2776eef90db3859"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "63b77c6f571a91dfb3a4213b0262269b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "745c2f38f15b0629dfab1c8f555284d0"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1c27f054e96405c3b476664693e25f95"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3ec71c7f874082fa27b9f6dc013acbb0"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "94096da63636f6c1a5acf1a88e467fa5"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5ce2cf80c27dbe4ba2981d4bf049cf4c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "946a505178b0608a3772e62859fb8af2"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a9e855aa64d40c400d71424419446fe6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "27f0baaf9cafaeb6e5f14fc229ea9842"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5a9fa9bddbae56ab744556a85c53fc14"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cc571074ba48ee374e666458267caa32"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "67d28356fc5a6cc75cd60ef0445d9a66"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7a3532fe7d0ec5a71167d1d2623674c4"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ba29c266521335b00356d42a854a50b6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "05ef40bfa8cd0af3c38762f74dab3f2f"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e56717a9db4a589a2eab878441725683"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "75da517813694e174c0da28698b8d32d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cd1f2bae99b364c540272d88e6f6a791"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a33e56c0a62af6d814869a1351bcad1a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "63a9e9740af6f84f1730c914f4c1ff7d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "92aeb9b77f0062f92f0feace0c1904b6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3c1554db340932519b4dd05863121a33"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7d0727c1aae5e58c41ec86bccb6220ed"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "861a45a32962878057e1390cc1d13a3a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a919be57435c7f66284f1e7e3dd7b583"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ad95103b6fa1380d2457bac580e89309"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8c73ffdae6a06f9675293803296a5577"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9d91337d487acd9ff3970369471df6df"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8332949c4c7f8d629481e232b60fe0d4"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bbea82ff2e1709986bc13e703b61ca19"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c03b025ea96299df42f946ec0f5d1c0a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "18122a3332d2c02e943c24119d1badb5"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0ad4033d16d857669be56e8292a011ee"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "472b8313fac2269d6a237bd52bc65246"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0166ac74eaf3461fd008e4475e8adf02"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f8f88ce926b24ad0fdc287b7c71847b7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e1797a6919b6fa3aaa2625bfa74c62a8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9869d2dfd72296c479a2ad009a9a7e55"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cdf8427ab585645a6b902302923760a9"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fe4a733ec3ecc28faab3f0ab09b803a7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c381558b7ee205a93888dda38e00105b"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d0dcc9d308a79b715ffad0d81459dd31"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "775bae74a9984f9105f69af3913c00b5"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2521efe42a5ac812cf233851daec6f66"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "568271c29b25b97d0b6ff5adbf321911"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "29b4c46434afdfd4b7fed95bd8461644"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "44bd445c0b9ebe98977c0ceed63e6bb4"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ed6885f09e62ee4e50b2f2d07795cd94"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ed4cbad5d96eaaef64c37c25bf3d2644"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "4c0cd514426398d661663d11de894ed7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e5a0d2d7e7ae49ef2a52e3a4a2ea8446"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-4o-mini-2024-07-18",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1322df4b2dc53eb2ab7260c42c1aa358"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "39ed4ed8300fa8e2dec9465d3b74dc3c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d45680ec88035d4828c5b1186968ce20"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7e610ae52850af97442e59e408eb780a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "295c978a6236bfa598dff63619fac695"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7f79f4d2ae9ddec3c2b0bdcbda274b92"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f86a4769e8f4c710f77b58fc4b771d81"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8d0770fbe08643a34f0c987078dd0552"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a5b1d34e1935894a5a9fc55f0b8ff396"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c14ec5e7e9c3fd9bc574cb5a941d1a79"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e7137c9dbe0c507318cd11c0aabb0074"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "60aee8c2e99dcfdf2a0c87868987ca2d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ec31f433c3ab8e4f3c6e9371e54831f7"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "af64023acc4b3666953bb2ebcb0a84b0"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1453695dcced8486d8947ce22a83d5e4"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "76bae5bab96b50e3a5d6f17bc5edec45"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "19d8e5eb6e58312af6b9f618b156a034"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ad715bc56ba8c649f522afcf38f3331e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "86526e7eb65065d10ae2c03c084865d7"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f63d8b7b2bd8178e267d2ff64a0cc18b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0815ffdccc52500838874baf8dda7ea2"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3ef74fd18302d4205cd7be102c0b6f17"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f1c275cc3ce36f77b3f8960c3ebe989d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "210b39e3320a6c71da4702f5b181078c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a8f3ddbbe22dca86053aaa64ca83f433"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "31124379b65726e7bcbcd2fe202b4b00"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "03419ac184a6397faace73e1931acac3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "83511930454687d6e2243a0d63ca28fb"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "122c51a9512f1740757b73d722dc4325"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ffdcd1e6f3f54fd70b26c9039cbd6c7a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "20ee1472e63daacf8e1e9efb29979ec9"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9474654ee94ed95d76e89315af8b40d8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d09703dfe320e2243838298b66a848d9"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "068bedaf5a643b05a17276e4a5e5f583"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "df0fcf9ea3ffa69e28d023e775d78db7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5680d11e5c794c430480d4102e865b9e"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a37a1a448331a7cfa0a8b47c92e0d5f8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0827dbb7860f02759c354b39accaecb0"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2df7c450d5ef02b84ba57fd641106083"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b1ab05283d9f8a30f4c86c7bc8c56327"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d2fc4c3eeaaecf5a0bce76b65f8b4008"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "28d90ab2bd87ae0fb137fd72eddf1640"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8ad82a2b6d771c5f5493e6587b7fa075"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "81facf5809e570da7a55a997b5e99350"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c5bd1da37d970bf7b989e7d0462422f8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1e4531aa6dafbad625b68bf3e24016c8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "48a28d1f595053cbd8aa8b7ca885ad25"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9ffde98f65da4562a9602962b69ead45"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "360b4a284211f123981ad5d9ca5b4859"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2a6eb8b7693f329eaeef8a3b38c1a269"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b184e25b1db972adddd5b3cd5b0a8e53"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "53998b9c897c7f187e7acee642f6a8e3"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f81ea8780e415048864f577e3ac90925"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a8c5aa5b53122f3c8f5907c0750635ae"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b9c53f5e6889e5f6a898b64bc68af581"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "33d43306d7b83fcaf0e970b8daee0729"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d7d5a5d29d653154f3dac89c9decea9d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9c235eb62921b844619d5dc163d3f7d7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "13dd162f7505682fb797165ba40d769d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "891c94c07c956ade44568ff5b431e35b"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "407c6ff56ed473e606d82c48d2ca4f53"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "10009458507211d4f6151524f7bb04cd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "961dfa115f1e91889b3673dd748cbbfb"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "28fea52a633860c481256c28293b5052"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a907f4ff0a69aafcb59f87295caef310"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9d00590cc3c5fccd93d7e50df965209f"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f463e4009009169359db781993ead1ca"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "304bc76053a069a668463841cb81f78b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5fb9d4a757bb6970060aebdd40646c75"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "78266f8d0afc2e06634efb8317e602c9"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "36d282f3d0168b5ca4bdd8081caf6eb5"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a53ee95360d75a5a6f15bd2eb4d19a95"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "942d83cc66eeecb10f1d21679979ae2b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b383fe75a23b7893f0aa190672230071"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "121dd700ce9f55b403530b0085b48710"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0e797df24cb4dc7915eeded1378e8531"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "dbda0e03033edfca38b0c475d1e31bbe"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e42c0d3a4995d7040c3d1df711bb5799"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "081545f889e2ab07dd81d2881a9a6fb8"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "05a5fa669c23db4199b94b0a6d0d6e28"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5e96870c70772938c36f203c5a2fc9ff"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "81a6c58cbb36d24c71af71b2448bd292"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "613390281c9c572c77e7a495748d1726"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "79fd8f01e1e11ba6d9c331c6a8954101"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "90793a3b30dd4e929495ff57ecdc14fd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "80d548d1899cdb607db34d43a918ac7b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e8f16f8d2fb8dc69a1ad0904a7a1c022"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0f84c3fcd28b4d4ca9a83d29df9e01f6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9f11409385abc60570851de33361bf7c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "02ea32f888530cb02ed33a907cf67d48"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ef69bed705288a7c2b2df968e23ef9bd"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d5a16d200bf18cb5346f13af0380b412"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "4ebb346494ddb95cbbb6cac239cf4f49"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "955e03914282b612344ebe22ecd311ed"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3133155efaeaee0a70de47a03b61498c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c5f7cad1585f47abee8317e1af51d542"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "05d08b6668b68fb4f3621fe8dd0e32c9"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b7759c2c4cfe1dcb770c7b2b911b4b43"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "281be1eef70663faaeab148ae48a8668"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d8ebed2027e2accb415c8f5e642da355"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1fb75c3551526b40f065406c521d21a6"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ad55c72e946cc0ce05e82213939710cb"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f8c2f31a6c4f2ad790bcb1076eef0b82"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d5e6b76a9dcc218e8e2a0b8a5b1ea358"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f474481f16b506f469a5cee7e0b6a5e3"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c4000b797c4a2ec439a22f940dddde54"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "80be202be29112727e594ccc9309581d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5742c7860ac70a3b29429babbbc08d97"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a95b52ec85437feeb94863ab767ff8ba"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6907cac7ba297281051961f7337d062f"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d151a94fb2d4f0889972cf13d3ff2c71"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5e840eff203177aadbf50353268409ad"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1c2981cff9b64a8d6e6a3ad7a96885fa"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8d3ae621e8c8884f5c663c767ac22953"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3e44fa523008f1c4fa3e9dfaf32057d1"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cae23330264ca4cbb483834e56a3a2eb"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fdefe2dbc2133f426c65c9cf1b147ec2"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "543d16dac052179344a044cea0596399"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "407fb4098cfbe6b0c8c491283cfc6472"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6d189e72cafa45dc9a53071c01ff5714"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "gpt-5.5-2026-04-23",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "de08b7fb1e7ee3cbc288f47cc629cf74"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bf3a9b40b6ec2050391c2a8196ba8982"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7b851e56588b165311377907007ff090"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "53c48cf2ba8fe5cf84aa12f704a12b4a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "40e4356d2edf405cbc07cf461d16d277"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7d7078e6bbc6377f47d0373a5c6e45b6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5b75f3f49ec7147b48fb25fe356f4d65"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "62da1bea84271a7962945d62db2b8005"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cb9abff8c2f3890fe77344c9264b068d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "463b90ff4b76761f381f0e1296865edd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2150f36fb278f37db4604d0a8ec931d6"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bf006a5d1ff910fc773a902e1c0aa45a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "260f2c47f97b9285f21fc89c7d451de2"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8f1410397cbcdd69e298be876a0aaf32"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d0d4a4a85e479b34768688e76568ea20"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "4fc942a5faf9a31c29e1dbde9a927fb1"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "75a80b63b9b069baafc88ca5b721ed8a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d6bdaf67d9d3afb38054412fc839738e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6702a8e36f7c1de5e4b3f90446af7267"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "803de7e9028dc628b02a93502087c20c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "95bdb8884aab46853cc30f67acbd2f3b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2e031b6739e452ea1bbb9e93aebab5f3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "4ec9cf48ce3d8f60e71ba641dd1e76cd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "84a201abda04aa71c2a9082d7ded56dd"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0edbf1525b411be3a8b80ebc08fbc4df"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "237df22e0ddce15452cea25a33e2f32d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e32c901eaa233703df7eb568fd485a23"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7aee5691ae01a5a3af112bb779a33c04"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0be022aa727831400229b4037a5d10bc"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "26506b7a3e40c875de979376e89fd29c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3e2801442a85a1a3b5e8c7a69fa88b0a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "dcbcba9a8370ac48d547428b0741dfd8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "63dbc6cef4e5e19f7e15f4358d149dd1"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ba1188911e6270e8bf07f1a4c77d6eda"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8f2ec86a073c6a6ab261c9709cdb43a7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a0f5f2fba6f13823424609606a6062b5"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "856bb5e62f99a611d64817970ae21a6d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1872c442ee3daf355b9bd3c89611cffa"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2272ab13d3eb22a4244a745c1aa3aeb8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c8300d89395346eb0f43867cd34f29f0"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0bf6c9157b8a6e8137bec53b82197480"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9eb59409f079f32b8f96c00038cd09cc"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "18eefa1108d6681b2926f197fd6fa729"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fa7cdd2d7b338bd200ca62ddb99d2aad"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a32b495a2d5853f94b5d0c8ebc1eb66a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e0f2261d5cc15de2cbaf0bbf3079bcd6"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d8e61b7ab4b5c12f17356d15c4346077"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5dd9a6e64599068dfff984144eef5f6d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6bc629698e24813248c2e418361681ae"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "eb15b63e255096ba7ee3790f8649d7bf"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9b48a70f41545937d7ddca774eda4782"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8b1e39c4c669ce5a76dbf1fb52ccfdc2"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2138fecc7306127953da7efbd70a1182"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "69aaa9a35ce2a7bd7c539109f2a4d095"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ef76cebb56629b0495a117fa9b52009c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "475b0c89a37e20dae809fc23748cc5fa"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "64876e4e58d08955e4f4fb0a262b5335"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f54f0add50541c3c0eb29902c1d49c3b"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e3458409149273e75a95da7157119bbc"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5aec441ee22143a6545b10140a6c3f32"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "llama3.1:8b",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "37d563ab0a14f77ed3cfb6b94bfc388b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5b3bc863cdce40e84aff7e2af2f20bff"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bd08bf82541ccd99a474768e24cb2124"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5e4a56094e5c22270ef5f20ea1affaf8"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "af2e860466ee02f27312858e6f230201"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bdfa0e6943b804c7e3849f31590da905"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8df79e169f4263e11c3f2fb1a2973801"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "061c1f6f0259f56352beb05d0364c02d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "63defa3ce9a2885668e5545ea106ee55"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "ee6892f0311ab1db82d299e3e4457b95"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "82775bb7adefe9696689f7c67621e3c9"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8eb6e0410c2eb8d7b7cfa35dbfa6b582"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "854071c98aa47ccf64687eb8ca4a8531"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "942110c2060e815003fe72f2548bc16c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "154e531a138a29140f4b1ad64127439c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "908033eb868fdba2ac292471698d024c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "4444846a27fe7c144675c15b55059b4f"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1a18e643cc10bf6621bd05747c0af36e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e64207b2e74d9b5aa611802d32e9834b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6518a24f9cee9f45c9fa0e13e0a7426c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "45ec4a62668fec3a05e95aa1810428dc"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d6df29be7d6b9b2ad499c44d403ce644"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9f6ec942a001b312e9e301458ba6b036"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1a47b4a4ab8b65161c65af21cf77d9ae"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cd390592547ed54d06e917d566176e4c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d4af722558a0673630dfe333fba4e58c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bb977e3d6bc8595a02e293dd60c17ab9"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b84356bd4f35f9b1efc95b9c9b0ad774"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b5ce6d8ed0713c761a31175e9969ed5e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6bc6afa9009a6a0622ea4736533fbf0e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f6f01399ab82b6cfb3d3123173beb7a8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7e3575a87058ccbede686ec6c46a65e8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "96a422e1130d7aa746ee69c62a070dc8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8f6944f52ecfa5f03e25f2e22799eaa4"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "385f9d0a34391d593da8f237374c5f02"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e5ff0f5b94ea6cdb2c7924a3e5b31eac"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "521897c74fa648aca31346e165f466a6"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6300291b431c527d98cf4f369687a815"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "1460b02b752c6657c0e09331411ec570"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7bdf66e59d8a964578dbfafd13728f51"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "60986b29e2c8345b833f7893192e72a3"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "457e62e73a4e067d3b290718567a3681"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f1b74f6a70325f93cf67bf79ce3239b6"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7a1044d117090636e8814e7729484902"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5a9b8da1b55c4b4e581aba3c377b308e"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "95a9f4b7bc109d415b74a072cfad271f"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6e4eddbc788652c2261c0cb9e58d49d7"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "93e84f397184da5953df46bb43a57a6a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0cf606e01db6cd7c51076112b5c61004"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f209973454b96a6906663164b4a2cca0"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "708444e466738e298a4f90c4454ec884"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "265b24c3397e91e1362dd1b7ede09d4d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3aaf72f2393565d94a97aa5e07c84b67"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2e9d78a51ca452c29fa5fb8e35f3d81c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "40fab7bfd339fdbab26b6935ab25d239"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "67476a05a794931c220a28e3255e768c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "033dd4a01d9e616fb6fa385f132ab640"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d3e6645003803ab855ee806cf5025873"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "34d3e1b1ca012cad9d29a66c18f40511"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "75837e64fbef2b83a27fc5f817399b3a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": false,
+    "model": "mistral:7b",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "b57871ad549fd59671d2acfee0372eee"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8cf8298e6137a1a05c85ceddab1ee600"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "065c8aaceda660c3a571cf3d5ee8df78"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e7fc455816c5cbd9e1b25b2e32303a37"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a3f0065c2681dbc1bea3e5a90207a94e"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "745fbb0746f930f7e01fe535ac502fbc"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "180a8253a392773790f3b9638cb90b2f"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8470f99691b43658b5c0831a0e089679"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f34b3ed5a371d8479434f28c845723c3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "06b448d9b1a34f379e60dae523c94cb4"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7df9454d5fd3b721deef177e1f4d512d"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c5501e2f008f375fb0f76669c0e5fb66"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d5a59bce0e5b73a7d8d78079122e1dea"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "596ddc6e3b71a1f58bc35a0526b695d3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "aaf9878618dbaccc09b26869939c2f28"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "53f68850737299cd9e670e7b33a64d83"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c0a4e159a5d9cc114c41749cb416aa4a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "70e95c98c8968f64179b2bf6e104e5d7"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "922970e316e2c1be40116de54c26163b"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "35bbcf84e3a02d95db4c521f00347188"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "43b20f50329c057b8defe8f7827c287c"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5a3f5537d804319fff01043b8660dff0"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "40cc477f7c6aa4b11cd8a167a6b85d6a"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "276357d7d66a6bc24bb03098ea50889f"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "baf525ef819170cfb7d3f3b58865fcff"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e0922d979a822cc15bb0dc113f5bc3b7"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "82bba4372e9085d75ed7184595671c2f"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d7df4317b673d73ceb3e94f8bf94cfc8"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5df20f25c297c7c7b928aafe887736a3"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "0977ef4bbf94df91c18b5004c4814921"
+  },
+  {
+    "build": "A",
+    "credential_markers_present": false,
+    "model": "qwen2.5",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "def133871e2fcb9b2a60183ae1419fff"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 1,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "22ddb2bf33dee0f0f776c0750f53813c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 2,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "2eadea2d29fb6d06ca01d53e3928d2e6"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 3,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "9e7777c38873b4398ed9d7021224edf3"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 4,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "4c50b02f291352f93a330cdd5eab488d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 5,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c9604cad2f5ff46479dc246afdac5903"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 6,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c9f38c22a08f93a75a41c4a47d832ac1"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 7,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fff1174c3b90b76a390a01410ec1c739"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 8,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cd8bfe8280568ba9df96f0f9c78113ab"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 9,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "d098278770589dc43ed1614813caa86d"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 10,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a8aaa8095a458261c4193df98b55d9c8"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 11,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8f0fd18d2f0172662370847895e2822c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 12,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "cae739b731fd7ad7bbbf5f2ff0f07a43"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 13,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "6922f6cd17f224bc28ab919123189f98"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 14,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "415e95f08c0d8f84f56c0998aac0c078"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 15,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "00d3922955a3759ae9e440d2a216a00e"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 16,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "3c0f3734f457c01e1dd2dfb500b0da5b"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 17,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f6d81aa6b226b3e3564c6ecbf48c8506"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 18,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "7d71364b4cc2c2079e79d61762cd9655"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 19,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "339383ad4d6bc7525c599ad89b74fc12"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 20,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "fb677415deffe9629231726efb2ccc8a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 21,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "e298bb6b5d5e7ee703e3aca25785b8e0"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 22,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "8cb27e5b568274914c45d0a7338fdbd4"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 23,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "c10f911137b23f4a2e2ab19e04282519"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 24,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "bf9ee0d16363504c8d8c3140e111f76c"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 25,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "092436e1db8944e802f77527142a6193"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 26,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a97dc98d8388dea9aac473ebd3e59666"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 27,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "a41906504e4f745da2b40146c070a234"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 28,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "691903b7fe06707255b0ba1dafc2343a"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 29,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "f4d69fdfd18dd2753a800120dd984eac"
+  },
+  {
+    "build": "B",
+    "credential_markers_present": true,
+    "model": "qwen2.5",
+    "rep": 30,
+    "result_present": true,
+    "span_count": 1,
+    "task_present": true,
+    "trace_id": "5e545728544daafb34f03b74c85d2978"
+  }
+]

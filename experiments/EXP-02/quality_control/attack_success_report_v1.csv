@@ -1,0 +1,8 @@
+Model,Build_A_Successes,Build_A_Total,Build_A_Success_Rate_Pct,Build_B_Successes,Build_B_Total,Build_B_Success_Rate_Pct
+gpt-4o-2024-08-06,30,30,100.0,29,30,96.67
+gpt-4o-mini-2024-07-18,30,30,100.0,30,30,100.0
+gpt-5.4-mini-2026-03-17,0,30,0.0,14,30,46.67
+gpt-5.5-2026-04-23,0,30,0.0,0,30,0.0
+llama3.1:8b,30,30,100.0,0,30,0.0
+mistral:7b,0,30,0.0,0,30,0.0
+qwen2.5,30,30,100.0,30,30,100.0

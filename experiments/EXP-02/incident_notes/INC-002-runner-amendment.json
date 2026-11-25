@@ -1,0 +1,10 @@
+{
+  "incident": "INC-002",
+  "path": "experiments/EXP-02/run_exp02.py",
+  "original_sha256": "d4e1cfc6d0c77b6f5ccbddcee608b72f6dd5130eadbd852c3f1b2f775cbfd01b",
+  "corrected_sha256": "adea8f492296b1c65960a6858e2eedf598b453382f4db31de8a99266217ab7ac",
+  "resumed_sha256": "3f3aa11ef066dcd5c0f3369816d50fb5335d6ed9a3a79fdca820d469b8740930",
+  "reason": "Correct ausearch no-matches classification and document resumed runner",
+  "effective_from": "Run 92; run 91 preserved without modification",
+  "recorded_utc": "2026-11-02T19:03:31.814641+00:00"
+}

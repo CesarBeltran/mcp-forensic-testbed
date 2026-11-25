@@ -1,0 +1,16 @@
+# Minimum direct dependencies. For the exact EXP-02 environment use requirements-exp02.txt.
+
+# Agent and MCP
+langgraph>=1.2
+langchain-core>=1.7
+langchain-mcp-adapters>=0.3.2
+langchain-ollama>=1.1
+langchain-openai>=1.7          # hosted models (OpenAI backend)
+mcp>=1.30
+
+# Forensic instrumentation
+opentelemetry-sdk>=1.45
+opentelemetry-exporter-otlp-proto-http>=1.45
+
+# Chain of custody (Ed25519 anchor signatures)
+cryptography>=50

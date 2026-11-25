@@ -1,0 +1,2 @@
+timestamp_utc,model,backend,build,rep,trace_id,agent_rc,run_dir
+2026-11-03T13:52:41.520640Z,llama3.1:8b,ollama,B,1,dcbcba9a8370ac48d547428b0741dfd8,0,/home/joseph/mcp-forensic-testbed/experiments/EXP-02/replacement/runs/llama3.1_8b/build_B/run_001

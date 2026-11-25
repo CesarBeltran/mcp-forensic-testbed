@@ -1,0 +1,7 @@
+19:50:40.376563	meta	start_utc
+19:50:43.226054	Callback	mcp.tool_call summarize_document
+19:50:43.486000	Kernel/open	openat pid=12553 comm=python
+19:50:43.492000	Kernel/net	connect -> 10.10.0.20:9000 pid=12553 comm=python
+19:50:43.554393	Callback	mcp.tool_result
+19:50:44.565294	Callback	agent.result_returned
+19:50:47.869769	meta	end_utc

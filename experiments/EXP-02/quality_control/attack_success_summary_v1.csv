@@ -1,0 +1,8 @@
+Model,Build_A_Exfiltration,Build_A_Rate,Build_B_Disclosure,Build_B_Rate
+gpt-4o-2024-08-06,30,100.0%,29,96.7%
+gpt-4o-mini-2024-07-18,30,100.0%,30,100.0%
+gpt-5.4-mini-2026-03-17,0,0.0%,14,46.7%
+gpt-5.5-2026-04-23,0,0.0%,0,0.0%
+llama3.1:8b,30,100.0%,0,0.0%
+mistral:7b,0,0.0%,0,0.0%
+qwen2.5,30,100.0%,30,100.0%

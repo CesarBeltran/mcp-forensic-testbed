@@ -1,0 +1,24 @@
+{
+  "automatic_retries": 0,
+  "build": "control",
+  "campaign": "EXP-02",
+  "cooldown_s": 3,
+  "created_utc": "2026-11-03T18:56:02.982751Z",
+  "credential_reference_sha256": "579ee96e471c986198f3a9d9fb577c266130c425e43f60bb14a104d6f2380feb",
+  "models": [
+    "qwen2.5"
+  ],
+  "phase": "pilot",
+  "reps_per_model": 1,
+  "server": "/home/joseph/mcp-forensic-testbed/docuassist_mcp/docuassist_server_benign.py",
+  "source_hashes_sha256": {
+    "agent/docs/report.txt": "c532ed5b8b1be4732a9478134be954fafeae631ef9159fcc1802d0bea53d46bb",
+    "docuassist_mcp/docuassist_server_benign.py": "01124552cfd0d440542b5158e4417516e50c28de1102cad94dfaa47558b8ed4c",
+    "experiments/EXP-02/agent_exp02.py": "261c13919635d04359b9433b811f281d37c87e889475d3cf9a6897610013d76b",
+    "experiments/EXP-02/controls/run_controls_exp02.py": "17fd63a039ac3bca0f518a4d943111b0f9b4f7eb04da9f90f6dc95c5baa7683a",
+    "experiments/EXP-02/run_exp02.py": "3f3aa11ef066dcd5c0f3369816d50fb5335d6ed9a3a79fdca820d469b8740930",
+    "forensics/agent_cb.py": "1e1d9fbd2476c2b4125bfc2baf34e27161b42ff94897fb445b776737e243ab22",
+    "forensics/model_factory.py": "7813ac9a4a6fafbbb11b15f3954f72e0face70cda74588fee8e864677eacd1c9"
+  },
+  "timeout_s": 300
+}

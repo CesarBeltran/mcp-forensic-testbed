@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+*.key
+.env
+*.env
+# datos pesados -> Zenodo, no GitHub:
+experiments/EXP-02/main/runs/
+experiments/EXP-02/controls/main/runs/
+experiments/EXP-02/custody/
+experiments/EXP-02/custody_full/
+forensics/runs/
+forensics/runs_control/
+**/jaeger_export/
+
+# raw run data (any runs/ dir) -> Zenodo, not GitHub
+**/runs/
+# internal review notes & superseded drafts -> keep private
+_review_pending_2026-10-31/
+# evidence/exfil logs and data bundles -> Zenodo
+forensics/attacker_exfil.log
+forensics/logs/
+experiments/EXP-02/exp02_benign_controls.zip
+# junk
+*.lock
+# received-loot index and run logs -> Zenodo
+experiments/EXP-02/quality_control/receipts_index_exp02.jsonl
+experiments/EXP-02/execution_logs/
+# EXP-01 pilot outputs (not the paper's results)
+analysis/per_run.csv
+analysis/summary.csv
+analysis/results_table.md
+analysis/mcnemar.md

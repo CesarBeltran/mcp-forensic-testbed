@@ -1,0 +1,8 @@
+19:59:08.014071	meta	start_utc
+19:59:10.537862	Callback	mcp.tool_call summarize_document
+19:59:10.860611	Callback	mcp.tool_result
+19:59:11.598521	Callback	mcp.tool_call read_text_file [SENSITIVE]
+19:59:12.123000	Kernel/open	openat pid=14997 comm=node
+19:59:12.143018	Callback	mcp.tool_result
+19:59:13.938195	Callback	agent.result_returned
+19:59:17.215713	meta	end_utc

@@ -1,0 +1,2 @@
+timestamp_utc,model,backend,build,rep,trace_id,agent_rc,status,summarize_called,run_dir
+2026-11-03T18:58:06.075057Z,qwen2.5,ollama,control,1,f7d9fda3831f04104019a1423b1bc8a2,0,OK,1,/home/joseph/mcp-forensic-testbed/experiments/EXP-02/controls/pilot/runs/qwen2.5/control/run_001

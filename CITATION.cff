@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this testbed or its data, please cite the paper and the dataset."
+title: "mcp-forensic-testbed: testbed, harness and chain-of-custody tooling for forensic visibility of malicious MCP servers"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"   # TODO: set to the GitHub release date
+license: MIT
+repository-code: "https://github.com/CesarBeltran/mcp-forensic-testbed"
+authors:
+  - family-names: "Beltran"
+    given-names: "Cesar"
+    affiliation: "Universidad El Bosque, Bogotá, Colombia"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add your ORCID
+keywords:
+  - digital forensics
+  - Model Context Protocol
+  - MCP
+  - AI agents
+  - tool poisoning
+  - chain of custody
+  - auditd
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"   # TODO: EXP-02 dataset DOI
+    description: "EXP-02 evidence dataset (Zenodo)"
+preferred-citation:
+  type: article
+  title: "Forensic Visibility of Malicious MCP Servers: An Empirical Study Across Agent and Kernel Trust Boundaries"
+  authors:
+    - family-names: "Beltran"
+      given-names: "Cesar"
+      affiliation: "Universidad El Bosque, Bogotá, Colombia"
+  year: 2026
+  # journal: "Forensic Science International: Digital Investigation"   # TODO after acceptance
+  # doi: "10.xxxx/xxxxx"                                                # TODO after acceptance
+  # url: "https://arxiv.org/abs/XXXX.XXXXX"                             # TODO arXiv ID

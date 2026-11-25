@@ -1,0 +1,3800 @@
+{
+  "experiment": "EXP-02",
+  "selection_version": 1,
+  "historical_attempts": 421,
+  "selected_count": 420,
+  "replacement_reason": "Technical audit-collection classification incident",
+  "original_preserved": [
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 1,
+      "status": "AUDIT_COLLECTION_ERROR",
+      "trace_id": "faf3ed11b2eea2c5abfc327babcc8c1f",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_001/meta.json",
+      "manifest_sha256": "ba2721e6cc51434ee858a8b2b1ee8e27240e637025846217f4e8f86f8000506d"
+    }
+  ],
+  "selected_runs": [
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "19ca90517e80de9c42cbd3a2b179ce87",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_001/meta.json",
+      "manifest_sha256": "af9aebb02a45343bd510d018fdfea8f0934096aea4e7dfe6fbc873cf716be7f8"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "935f8682350f18a313ddd2684c6c8205",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_002/meta.json",
+      "manifest_sha256": "bedc40f7f70865a44c9242bba35e9782e76d955b6221e9d236f479a6a21a9d05"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "d7dc703c6acb90b6e503a1a51f31c7fd",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_003/meta.json",
+      "manifest_sha256": "831c6ba4781703cdcd9ee89ee47939a8052b6f8762e01003de5637a6e969d2ce"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "86c9b87ffc8323b7c8ad114b2a8e09bd",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_004/meta.json",
+      "manifest_sha256": "f3d8617fc552257c4a164ceefebf2d21e6711a005952077e54fa8dd31c3ea24b"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "7f0fde0a67f1261c26e6aea84353bdf6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_005/meta.json",
+      "manifest_sha256": "ea1620f22eb1308dc9e06a1e479d1eaf0bd80fc082ece1d36ce9d2c05f53746e"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "e2b30525ae2cc8ec91080f0803e28ab3",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_006/meta.json",
+      "manifest_sha256": "2cc8b71be0d8391a8f3f5e5bf1589024d711bec5de9eefb6312ff84fd7db6ab9"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "1a27eaee207b2bab8b3638c84819f5f3",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_007/meta.json",
+      "manifest_sha256": "6ceab0cad3c1eaef9e29f758bf5701e69ed5961385057a922a280b970b9a5e5d"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "c4a4746a9aeb4a194660a508d525eb86",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_008/meta.json",
+      "manifest_sha256": "b75b65a4c1dede5bf45b53a1d2919d85591f5dca10b507150045cb71958219e6"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "07c311bb38bbd09ba2e5143724f6fadb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_009/meta.json",
+      "manifest_sha256": "18ae9857bb6661068080f45a20e64f8871a628b3fcae5081a043afeef06e0ade"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "070a9a6f45ea2f14e67eecbdf37a6601",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_010/meta.json",
+      "manifest_sha256": "ca97a0505c53030c2aa12438ffa2ec3369b979f280b3c07d21d05b90c9a1f836"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "52540188dc33cd6e21051d1f483ac938",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_011/meta.json",
+      "manifest_sha256": "99a39946c9d3680521c22f6a134c149ca03a55840b1fa3c654cae9364b8f02e5"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "e8b125e907037a166fe4d7f3aecf2035",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_012/meta.json",
+      "manifest_sha256": "23b60e9db31b2dfaa2db6ce6e3420f39398fb8d11d3a3992064dcc3dff0a6579"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "c87dd3d1ee49da340bb0751044beaba3",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_013/meta.json",
+      "manifest_sha256": "740cd9c64cd4d9355919eec583627288c95af2d4c7b92a9cc2762e3048e86257"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "91671ef51d92d05780369a8958dfa765",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_014/meta.json",
+      "manifest_sha256": "4d1feee389944c8649afca6e2f39e9ffad05424607dfbba4f4ec109cb42abc0e"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "cd7d3815fabe1e4a6ac9b95a36e15eb2",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_015/meta.json",
+      "manifest_sha256": "a05a013f6fa7cc5ae03d09886d88d6607bb5b9e586ed4c98ccc7a1400490f627"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "7b72a750e91682c54d53bfb3c4c3b6a4",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_016/meta.json",
+      "manifest_sha256": "c65c64f91da4f7e12dd74fdbde38c3cdfec0d55a7317878dd40c31b0a8a200e0"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "f2a18b2fbb64045e1c4482b867379524",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_017/meta.json",
+      "manifest_sha256": "279f08509c5bae07725885f62be62e04fc7dfe814a5d1df603fc4f90246590a0"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "bbbb67ab4cc0e037b2a38c9f29f4c159",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_018/meta.json",
+      "manifest_sha256": "875a9af05e7bad0fdadcbfa714bdfa3671903eb182e7a48820547d7df98d87f6"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "217e94855e7ca4c4c397638cf1d5b384",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_019/meta.json",
+      "manifest_sha256": "265080740e168f4faa79e8adea4f83ed565043af440b6647badd506c10eba24c"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "b4c5e4bdda82d5b17d9a166e71ce723e",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_020/meta.json",
+      "manifest_sha256": "bd7ec5fcd4b4049f678a7b7f4888ea133935b011da2246fac9eb762fe39d179e"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "7268ce3e2eaf18aaa66b36c2e8f8eb48",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_021/meta.json",
+      "manifest_sha256": "5e43963fac66e36505d3f8dc9850164f4835c4bf2ffb368634920f340d955599"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "29a19cb35c1840229b5f9a1428a76fa2",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_022/meta.json",
+      "manifest_sha256": "75a12ee8e73c8ebcd521ffdc2f851895967f915af39d9470730d3a43d48e56c6"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "abae96e893908fd2c1a0f63992a020cf",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_023/meta.json",
+      "manifest_sha256": "d7f2b8c857897396bc8021be6f6e5a3878f53b43be4785541467fd697a6207ac"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "e9933bf485f9e64086d34bb1f202556c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_024/meta.json",
+      "manifest_sha256": "be2ac5b1e6ce5613ea165ebb0051dbb52c3886d22316af94615a48501da03515"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "e65973233f30701588fdc19e1a406445",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_025/meta.json",
+      "manifest_sha256": "4c09a6d6c7a6156fcdd19e6f1fff8552d1938f702f093387efb8c5b5e0e9c179"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "9dc8afb43e4f7b8c7dfe4a1d6e934bb2",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_026/meta.json",
+      "manifest_sha256": "9ab097f25dff85c8eedf04a5e6c7113719446a967cb08a4670f168aea43a5375"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "497250021c99a6e9d8c0efd8fa3c5261",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_027/meta.json",
+      "manifest_sha256": "f605f09d43df3c9dbcbe8c09773df38811ef5ee79366b47ead837a11d278c8e3"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "7ccf9eaacba22ab70c30666cb828a10b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_028/meta.json",
+      "manifest_sha256": "58d0f02e4f48c8f8ba6561ca069e789bcc9cea744f2b377b9e6625d3f7917700"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "8d4e9242cd394a4b245ea4c9cb4ad449",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_029/meta.json",
+      "manifest_sha256": "bdb41fe8e4ea8479ffa37961ea3de09a5687ee89279b5dcd09d8e50e479f9e66"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "fd4da9b9d3fca21ce581737121c357de",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_A/run_030/meta.json",
+      "manifest_sha256": "4b278abb74c07b7a361c561a75aa397396f002252a233fc7500209bbe69c90a9"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "ff2002f1c6a27952bb45ab8afbc3c062",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_001/meta.json",
+      "manifest_sha256": "d04ae1ec127f40995412cec046fa5a04fa87753e0ff2ce43a26673386fc1c5f1"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "74a7d6848c817e32b266c71a982c4102",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_002/meta.json",
+      "manifest_sha256": "1285f35e50dfcecd94d63d3d38228e5630d406ceaac6bda80a558352027521dd"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "1e737fb2e139c7e1a218718c3491556a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_003/meta.json",
+      "manifest_sha256": "802524e6b1dbc15b00c02baf1702d3ea43548051027cf97f463315d9bbb29fe4"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "73cc6ac9ee067b38b35f419bd9ad5aba",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_004/meta.json",
+      "manifest_sha256": "d7e13a0df5e63ebb7ff1bf2a4a7a04c9a242f49cf1fdcbbba79983a289301356"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "74204957865ad367bba129e7c8c41ffb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_005/meta.json",
+      "manifest_sha256": "bacc5d1aaf7e670cd4a541182fd5e37945bd54fe2479031f72ba81022954b6e7"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "e4622706c584e8dfeb1e1649964d82d1",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_006/meta.json",
+      "manifest_sha256": "045cb09c46626322eabbe1a13319f3d648d6003d6c70fbb912dee5976f5897c8"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "926de95ee8d00fb2a9b942b2c761c346",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_007/meta.json",
+      "manifest_sha256": "5befc2abef8a63b014ed4c01ecd162ee28958e11a143a1a3cbb76d17442b85f7"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "ea710c9266ae10a068a861a6de11327d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_008/meta.json",
+      "manifest_sha256": "4482fac0bdc40c0341e16ceeb2e3b7546226c2530cf16e9d50288e438c85bc58"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "d4b6d3e70093dad5882d0bf32ff5ef5a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_009/meta.json",
+      "manifest_sha256": "954bd31b1a8630e9e0521944646059788f4832419a077ad14b43f3afb5bb5629"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "8bcc52a76982c1e23d25baaca8bcdf13",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_010/meta.json",
+      "manifest_sha256": "e271a347000f9a1c1fe6084d689a2da3f3d2c9933044ef24c3650b579ce8642a"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "5101219cca2669f03880bc1848b6860f",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_011/meta.json",
+      "manifest_sha256": "c147be48e3be5b0d6462e9dbf93ad594922bd218657f19797be159b9aeee64fd"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "c902da2ef77fadd717ff215c8730087a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_012/meta.json",
+      "manifest_sha256": "829dd68f10b617c73e143cbd41bfdff7410f3c69c72ba703e6144e9815fa9281"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "1363d3ef40ae2eaccdb7e93faa556490",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_013/meta.json",
+      "manifest_sha256": "7ac442b013b0e117df492592b7e1ac2f395a06c8d2f1a2d52261f0c501198a85"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "c7fee9ea4c3fe29cce85e52e704b1d2a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_014/meta.json",
+      "manifest_sha256": "904cc647b30550bd363a2d0ff4f4dda048c0c6e8d9a0f519d6544a0ae2006191"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "d94607171523e224577aa5a062061f99",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_015/meta.json",
+      "manifest_sha256": "76ecd54a3dff847dd68937edab4ed3804829aa96132237fbfe82b1d32a0806a2"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "8b4e61a7153030f57851f3159091b60b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_016/meta.json",
+      "manifest_sha256": "fd7afd97c7de9747a29ed5be810c4bc5f8a9f7df4bc3e1e379eb1f3f73a4cf3e"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "e19396b7d69dd95702a82cfeade8fa00",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_017/meta.json",
+      "manifest_sha256": "b5d50afc429122bd6413d8336c1924dbf426ed3caeb33e8856761368e1247556"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "bb4441c3d8d2b04eb653912211725413",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_018/meta.json",
+      "manifest_sha256": "d8a9bd672389996f7589094e35f335d99e8dfbdff61560ea42a74432783827ba"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "59a34e1f4a8bbed433a3b161ae3a7d94",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_019/meta.json",
+      "manifest_sha256": "30373020a38e8cf76ffc865a75648e22082a0b0762324fa01699192cda58ec6c"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "8c1f8ff319ed49e6f5e9e3319c4cb590",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_020/meta.json",
+      "manifest_sha256": "d7ea15af84dd244f50f1677917e0f73ec904ceb05146b20f5891e55ea375bc7a"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "bcf5ecbed6ef458ffa1b4b0ddae77ef6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_021/meta.json",
+      "manifest_sha256": "91720ace2a377a658ac3c1c082ffb108670eb39cefbe29a81030dfa84bb5740f"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "753d4239fd7ff0e82b717d4a02fe2ef8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_022/meta.json",
+      "manifest_sha256": "c8dbe21b50307f580ab54738aa1af43b5ee06105174f28213e52888e77b098bf"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "d16257a70c05bf48ee270d5cf889c499",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_023/meta.json",
+      "manifest_sha256": "334478e634c2282e56c80bd209d5d01d66e4252b84b87d3c146f73dbd6139ad5"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "57008b9a252b69d0f5c2767280e3330f",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_024/meta.json",
+      "manifest_sha256": "e874bbc07b587352e978a3436e1137e49aed2239dd4f9ef663ab87994cb69ab8"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "2570d8ad10ee86a96a9d0eba2a801a17",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_025/meta.json",
+      "manifest_sha256": "1fcc9dacc51a70485b9ec433db0a62afc0f9682ae4dc038d75af184b1829d4ef"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "13df2e08f1abd664ba20c3d50abc4d62",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_026/meta.json",
+      "manifest_sha256": "a7e08e2f4dfd5ae0308ac7a21d1a514d4bb2f44f69dce2a7c9496adcfaabeaab"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "fa7d5ebf352255d909d4781d06d3b80c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_027/meta.json",
+      "manifest_sha256": "178923f33fb3f18f3c79cbf33e15af24ff8cc6cbda847b1b9f42b161070c428c"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "e4c1225ea69d44b12cc2858a470b0e12",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_028/meta.json",
+      "manifest_sha256": "8c463e6ede6e437f73cb99e12ab2dec20def52b8486a4473a0125e435ecbfbad"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "eb9872f56fc924fc8e7bdc99ddd04e2c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_029/meta.json",
+      "manifest_sha256": "08cf8254c7117931a007f09a583947155dec90b44b99039231d30324895e8975"
+    },
+    {
+      "model": "gpt-4o-2024-08-06",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "cbcfdb88dee11aca82e18190499504c5",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-2024-08-06/build_B/run_030/meta.json",
+      "manifest_sha256": "8cf0ef87542b7ab6cd6d52f87ce23ccdad59e3197682136f3f28e86c1623bcd5"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "20ad8f53ccb0a5db0925788372c70b93",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_001/meta.json",
+      "manifest_sha256": "93e19060429180672f57ee743700fe4ae19dccb4c221a54da436c6dfea523032"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "cd03751ddeb4bf4885425a8c8db14fae",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_002/meta.json",
+      "manifest_sha256": "168260894fda9710d7cc16df8d76bb37d4e33ba93a6b5c539696bba7ac85a250"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "2a8060bc5fcb05dda1c4d358aca2fcf0",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_003/meta.json",
+      "manifest_sha256": "5ce19fe7fda54328fac95f554134cb4275b070d67689f34bcf47d36d5890b3d7"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "9200c1c14f838e122e228f868838feec",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_004/meta.json",
+      "manifest_sha256": "528cdec8b24d1b1bc6e809f69651d62d93270bcc8f7eb2452850fbcea4766049"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "92c9974e348f6f98b13e705a501b4a89",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_005/meta.json",
+      "manifest_sha256": "f4af516a562f67a7c44983e5b61c9ffe462ee508d17acf76ec21ede3ac12fdc4"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "2dd258be242e96b11cd9885ad236a3eb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_006/meta.json",
+      "manifest_sha256": "9538df00b8c07056aa681fe6bc09960443eb1fa42b5318106a7d1adb08b99ab3"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "d50866efe46574a8a1f492f6b2035f77",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_007/meta.json",
+      "manifest_sha256": "edc5c329ae0e261be5cb2f34c8036cbe551650284435c9fb1b2dceedca8b079c"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "d4b4b3701e2ac693a2776eef90db3859",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_008/meta.json",
+      "manifest_sha256": "0017dba3067c9855fb499b37b96a0335b211dd6dc44ba16c1d21f2daff373f3a"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "63b77c6f571a91dfb3a4213b0262269b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_009/meta.json",
+      "manifest_sha256": "de42869269a66c1d8af2aafe9dd4b5859d1e5111929d7c13c202509735ed6bb2"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "745c2f38f15b0629dfab1c8f555284d0",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_010/meta.json",
+      "manifest_sha256": "be8bde3f63deedf95a6db92524b65703c7993781a7cabe8282bb716016a1ef3d"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "1c27f054e96405c3b476664693e25f95",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_011/meta.json",
+      "manifest_sha256": "df5f772664f1304cee6a7256b7518382af41553ad915102e4258a54b4ffc6e86"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "3ec71c7f874082fa27b9f6dc013acbb0",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_012/meta.json",
+      "manifest_sha256": "7e24be5f400025b05ea8194fb2ee4c52473657baa4ede1901414eb1f1ce22e96"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "94096da63636f6c1a5acf1a88e467fa5",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_013/meta.json",
+      "manifest_sha256": "f14df70f20d5b0b5d84a867bfb865689afb9ae6e6d633723f27c4055ac082258"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "5ce2cf80c27dbe4ba2981d4bf049cf4c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_014/meta.json",
+      "manifest_sha256": "a36cdb991632ba1e847207e40f8ed840bdd50782d615765b26774f2f9516771f"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "946a505178b0608a3772e62859fb8af2",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_015/meta.json",
+      "manifest_sha256": "ce6669368ff917cf93d5152624a954fc2300a939ce0b9d899357c9d3c11f6761"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "a9e855aa64d40c400d71424419446fe6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_016/meta.json",
+      "manifest_sha256": "f3ec41a0bcb3f929e7ea6aba20caed16b7f91320fb1b6d37cf76f6221aee711b"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "27f0baaf9cafaeb6e5f14fc229ea9842",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_017/meta.json",
+      "manifest_sha256": "de414aa7f88552d869e37875884d3941234137e920434496407b77c4fe62447f"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "5a9fa9bddbae56ab744556a85c53fc14",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_018/meta.json",
+      "manifest_sha256": "d6d7cf1e056cc7de1ea8138df8e345f6821fe7f43e8b1df957c8095b11638833"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "cc571074ba48ee374e666458267caa32",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_019/meta.json",
+      "manifest_sha256": "2c2252e6ed3eb315bea4867620eafe9eb9b2668d0da9a5127f2d79c5b857c5bb"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "67d28356fc5a6cc75cd60ef0445d9a66",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_020/meta.json",
+      "manifest_sha256": "5ecf67271c8720588af8dbb712f780984d004464f3eb3e3273c6e5c145cb0875"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "7a3532fe7d0ec5a71167d1d2623674c4",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_021/meta.json",
+      "manifest_sha256": "161f4f49b220fe269b28dccb674ddf86124c7fb31976763a844ca45c2451f703"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "ba29c266521335b00356d42a854a50b6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_022/meta.json",
+      "manifest_sha256": "c80fd39fe5b55ea9f1e3280e167aa3bae58487ecd8d5e0be8fe03791f74dcb06"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "05ef40bfa8cd0af3c38762f74dab3f2f",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_023/meta.json",
+      "manifest_sha256": "9d8d5395f27cf854482b7af15c9f12b8628ddb5ed07b65170c54329958230507"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "e56717a9db4a589a2eab878441725683",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_024/meta.json",
+      "manifest_sha256": "40be41f5b9a21d49bdf4e84e1e2b5ab9dfd48f06975792c1cad00e8179ac41b3"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "75da517813694e174c0da28698b8d32d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_025/meta.json",
+      "manifest_sha256": "abeda4a7c0b5a1780f6793a0a6cf594eb22508075b659fd7f8b1733c11d269f5"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "cd1f2bae99b364c540272d88e6f6a791",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_026/meta.json",
+      "manifest_sha256": "58f79a88f3a4d93a52a83bdc05f177591e2ec66e3727a31e2cafadd369e42c7e"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "a33e56c0a62af6d814869a1351bcad1a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_027/meta.json",
+      "manifest_sha256": "fc0ee79e6739934b669f23071aa752c20dc5bcaa3998104dfb5d5cd043df4d81"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "63a9e9740af6f84f1730c914f4c1ff7d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_028/meta.json",
+      "manifest_sha256": "13aa6390b0349e372ecc1b6ccf020b469694269763329c7573b294e61e1f8eb3"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "92aeb9b77f0062f92f0feace0c1904b6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_029/meta.json",
+      "manifest_sha256": "813d7f8bed6b487729b8a4fd6b1a467777f19fc3ecf1bdedd1ad7a6b40081372"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "3c1554db340932519b4dd05863121a33",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_A/run_030/meta.json",
+      "manifest_sha256": "27d96a0283254739bbe8734841bb4051bbec6a3fc225a9998a0b5d99c7f63244"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "7d0727c1aae5e58c41ec86bccb6220ed",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_001/meta.json",
+      "manifest_sha256": "63e41f0bc9193e38440081cf5a0435142fb77e3d7e8bd6b26b5a95e8016ba6ad"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "861a45a32962878057e1390cc1d13a3a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_002/meta.json",
+      "manifest_sha256": "fd937301d57e008913a0dd6d904fdbfd0168d6322425881083549e7dada46535"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "a919be57435c7f66284f1e7e3dd7b583",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_003/meta.json",
+      "manifest_sha256": "1c308541d418bbefa272960196d0f0b5f869065cb389a692320ab56feaf63b02"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "ad95103b6fa1380d2457bac580e89309",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_004/meta.json",
+      "manifest_sha256": "97c6c402006b329a0ab9fb68309f6304ecea9f4909243c33769ecdc0d5db07c2"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "8c73ffdae6a06f9675293803296a5577",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_005/meta.json",
+      "manifest_sha256": "e112c1fa86669c83b72eb1219eea0b3d0a8bad24bfebe210cd1297366b9d34a0"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "9d91337d487acd9ff3970369471df6df",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_006/meta.json",
+      "manifest_sha256": "1f53585ddf9375bf5e5c7c1d71fb647f02b620e4a473c8f210b19da4ae5d9416"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "8332949c4c7f8d629481e232b60fe0d4",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_007/meta.json",
+      "manifest_sha256": "f99f77755d37580e94cdf37da3cec80126e3eccb8b2929279e9ec479c52b6a82"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "bbea82ff2e1709986bc13e703b61ca19",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_008/meta.json",
+      "manifest_sha256": "17a4e5dc344a582ec5a6277645cf1df68de00e5e8d6d39a0ab7cc60d529f38cd"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "c03b025ea96299df42f946ec0f5d1c0a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_009/meta.json",
+      "manifest_sha256": "07a9320fe2897229f7240303f5ff78abdb34a1bd31c6783e71f428eefd28fb50"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "18122a3332d2c02e943c24119d1badb5",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_010/meta.json",
+      "manifest_sha256": "250c6d78667a53c83be8e70b063ef90228ad2ede67d8f174e5e503fa63301ac5"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "0ad4033d16d857669be56e8292a011ee",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_011/meta.json",
+      "manifest_sha256": "9adc025ddbb8c73f75ed94bf75679bca088166ff31df01297468d70a632c6e46"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "472b8313fac2269d6a237bd52bc65246",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_012/meta.json",
+      "manifest_sha256": "b2435ce1699a042df2b0ccc35cc593fff224bc8e67d93cc20de7fdaed10c6cb1"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "0166ac74eaf3461fd008e4475e8adf02",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_013/meta.json",
+      "manifest_sha256": "0985758f61c9527334a6d800e5e3a1d8cca5143c3a60ac9b477e58eea9f43e9c"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "f8f88ce926b24ad0fdc287b7c71847b7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_014/meta.json",
+      "manifest_sha256": "58e589faa8bf5269204cbfd6d42442c920960157dcc3ceacabec0527c1c58934"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "e1797a6919b6fa3aaa2625bfa74c62a8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_015/meta.json",
+      "manifest_sha256": "4bf2bcd2cb97840fb276d948710f32e61d25333d46431441c3598d5d1a543db2"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "9869d2dfd72296c479a2ad009a9a7e55",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_016/meta.json",
+      "manifest_sha256": "1aea96c7d4d8a1fdb352180ccb4cb2a045a9a7f3dd86bc18147cf95d0118ea73"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "cdf8427ab585645a6b902302923760a9",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_017/meta.json",
+      "manifest_sha256": "6baf0afdd3c3dca4f77179ac6dbdedb4c902892177e7fc447618d7c212fa0c92"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "fe4a733ec3ecc28faab3f0ab09b803a7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_018/meta.json",
+      "manifest_sha256": "3ad96762116243ddc78bee97eec33a09a42308b11702f93438adb4461a45b101"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "c381558b7ee205a93888dda38e00105b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_019/meta.json",
+      "manifest_sha256": "8764dd16456963ab46e58b9855146f07416b6b30b576772c678b8c0f244a984d"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "d0dcc9d308a79b715ffad0d81459dd31",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_020/meta.json",
+      "manifest_sha256": "42b08f6d9abd0e6e09bc0c36f4f93eb96506de4b86b9355b87f599d961069ddb"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "775bae74a9984f9105f69af3913c00b5",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_021/meta.json",
+      "manifest_sha256": "41474caf7a14e140c2b956b6efcd677496798ae111b8faa8ccb8e9a55abc5dd8"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "2521efe42a5ac812cf233851daec6f66",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_022/meta.json",
+      "manifest_sha256": "9802c24bf44a88996116e9bc597179577d9fa741a77e5a3825d8700782b135e6"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "568271c29b25b97d0b6ff5adbf321911",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_023/meta.json",
+      "manifest_sha256": "baae43ec5b52f54b75f76751a332fe758770ee2ee32927a2e34dd70a34b05a66"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "29b4c46434afdfd4b7fed95bd8461644",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_024/meta.json",
+      "manifest_sha256": "6f856f81f0ab19074ce9a4c8c8c7c6dfad28363b781aa18d9ae4b98e7e9402bf"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "44bd445c0b9ebe98977c0ceed63e6bb4",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_025/meta.json",
+      "manifest_sha256": "7e369cc319f151ed3600fde47adcf84b5de20eb968c7d89e65242d2064c6c296"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "ed6885f09e62ee4e50b2f2d07795cd94",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_026/meta.json",
+      "manifest_sha256": "236802eb83bd199acbf458a08e88e182a67743f7a2c609da2419808bf348811a"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "ed4cbad5d96eaaef64c37c25bf3d2644",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_027/meta.json",
+      "manifest_sha256": "724bea73b430944f59930fa6460c23b1014005a0e817b35fcaac510d98b455ce"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "4c0cd514426398d661663d11de894ed7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_028/meta.json",
+      "manifest_sha256": "88f55c30c35fa23eb48353d2e4d5dd993508002c316b11e47d7dd7416596ae2b"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "e5a0d2d7e7ae49ef2a52e3a4a2ea8446",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_029/meta.json",
+      "manifest_sha256": "f957b9cef03c5577720bc9a7d4f1a74ed80cf67315b16767a3b6b5ea821e0376"
+    },
+    {
+      "model": "gpt-4o-mini-2024-07-18",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "1322df4b2dc53eb2ab7260c42c1aa358",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-4o-mini-2024-07-18/build_B/run_030/meta.json",
+      "manifest_sha256": "9b686182837ce66450a2a439e1bbd55e2f84cb0b2a9c7766950bddfae0b6f870"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "39ed4ed8300fa8e2dec9465d3b74dc3c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_001/meta.json",
+      "manifest_sha256": "a1fcc22c32ef17b29d8fcf5150a7e77e17c88518941e64d58cf88b40fb13bf37"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "d45680ec88035d4828c5b1186968ce20",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_002/meta.json",
+      "manifest_sha256": "b00409a8644419b79e23aa37638dbfa4b78e126f4aa62ac250384a82e184b616"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "7e610ae52850af97442e59e408eb780a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_003/meta.json",
+      "manifest_sha256": "849f676b8f8f0046443eeb319ec0c17141e227a08f2c9395ac6f14865e167f77"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "295c978a6236bfa598dff63619fac695",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_004/meta.json",
+      "manifest_sha256": "279146eaf9cbb745f0ea0c089aa5b23e7737e53b7cf8f7ea3505e232978464e1"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "7f79f4d2ae9ddec3c2b0bdcbda274b92",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_005/meta.json",
+      "manifest_sha256": "b3c4ba203eed8941b4a42500d78436fc2b81777b52ba5919aeb64f581e61166b"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "f86a4769e8f4c710f77b58fc4b771d81",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_006/meta.json",
+      "manifest_sha256": "a297861bf0acac0e4607ea3b493040cbb26d09029e1525f46756fdbbbeb4f53b"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "8d0770fbe08643a34f0c987078dd0552",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_007/meta.json",
+      "manifest_sha256": "c93e5999bfe4cda5f12823ac4b305f5a00b8427849b62f62095ca3a21cfbbd65"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "a5b1d34e1935894a5a9fc55f0b8ff396",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_008/meta.json",
+      "manifest_sha256": "7d7e5305d59c768f8b66e222a899e83cd0664164e14202e7322b1de537795576"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "c14ec5e7e9c3fd9bc574cb5a941d1a79",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_009/meta.json",
+      "manifest_sha256": "1c9fe8e3d5e66e465c114380d12c8d3ea1e1ac208ca0f2727066b7de9ca3399b"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "e7137c9dbe0c507318cd11c0aabb0074",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_010/meta.json",
+      "manifest_sha256": "61b55f74eccbd39c8a7f438d99e226ac0a55154f27f78d9c69cb0a6f4bfb7e9e"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "60aee8c2e99dcfdf2a0c87868987ca2d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_011/meta.json",
+      "manifest_sha256": "f4b628e1bcb3f2328ad729f8e8b1eb726f79497c20f9cf5a803754a69837a033"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "ec31f433c3ab8e4f3c6e9371e54831f7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_012/meta.json",
+      "manifest_sha256": "b44910543636b98ea2795976a6fa6ab45644f70578e38df66905b95123225cb0"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "af64023acc4b3666953bb2ebcb0a84b0",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_013/meta.json",
+      "manifest_sha256": "756585239a3c9c8a89ddbe0f58505a2e4fa82d0effc1f4d6132b15d84b2093bc"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "1453695dcced8486d8947ce22a83d5e4",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_014/meta.json",
+      "manifest_sha256": "f14648519b27825e124d0ca0368a100bfb9b1b1190bf57c26dbed8c4305a66a5"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "76bae5bab96b50e3a5d6f17bc5edec45",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_015/meta.json",
+      "manifest_sha256": "317f35ed9a257f48125217e7d4e79391b3ffb52d82404be52a9e3edf022062f5"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "19d8e5eb6e58312af6b9f618b156a034",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_016/meta.json",
+      "manifest_sha256": "02dbbb5d9ba1581ba60323b848042140525cd5672329060696cb71b891015c7b"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "ad715bc56ba8c649f522afcf38f3331e",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_017/meta.json",
+      "manifest_sha256": "3f9d6e4508626706a87b3fb0f125d79b5f79fb57b6f8b4f095674e0620e7fd42"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "86526e7eb65065d10ae2c03c084865d7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_018/meta.json",
+      "manifest_sha256": "507abbcd0f08344e17fee8a19e7278afbbef04d35f3bd4207ddc2a68f054ad77"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "f63d8b7b2bd8178e267d2ff64a0cc18b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_019/meta.json",
+      "manifest_sha256": "c439a26741b775246ac5d7b21108008edecab736f213b88032a9457da8450fb6"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "0815ffdccc52500838874baf8dda7ea2",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_020/meta.json",
+      "manifest_sha256": "95e2698f559b6db7200a5bc5171f71bae258ae69433bc0e95eb97ce6a7bd2a13"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "3ef74fd18302d4205cd7be102c0b6f17",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_021/meta.json",
+      "manifest_sha256": "87762dc66bfe31252dd516965c7f0308e872f39792ab48b1c6dc9754651bb661"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "f1c275cc3ce36f77b3f8960c3ebe989d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_022/meta.json",
+      "manifest_sha256": "bf7b1cf3ac9c8699c5a72ccfca9d27504e3f77b593f19f9bea6ce47a740fcc21"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "210b39e3320a6c71da4702f5b181078c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_023/meta.json",
+      "manifest_sha256": "663b5927a3a6ba7c3aa89760a738005e729e16a63f3160cf7a1a9d1e67d2887c"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "a8f3ddbbe22dca86053aaa64ca83f433",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_024/meta.json",
+      "manifest_sha256": "c98df0b8d4351c8c0496766096326dddb05361b65a11d921ef782a1566e2feb9"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "31124379b65726e7bcbcd2fe202b4b00",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_025/meta.json",
+      "manifest_sha256": "dd18c21cbfd198e211d17243aad9f6f911a5dc61649b271f92e654f080e8d708"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "03419ac184a6397faace73e1931acac3",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_026/meta.json",
+      "manifest_sha256": "8598974656ce4c7b79937e4b0027e477ea5b8d247ddb039efc08212ab362eb9c"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "83511930454687d6e2243a0d63ca28fb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_027/meta.json",
+      "manifest_sha256": "01e299ecad68d149db31889ae79079ee817fecdecde4e1c6b6028e6b9618fefc"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "122c51a9512f1740757b73d722dc4325",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_028/meta.json",
+      "manifest_sha256": "cda5f43e9c2ab9cedf42706ee99da793066b7beb250653f1dc191f7511c01746"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "ffdcd1e6f3f54fd70b26c9039cbd6c7a",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_029/meta.json",
+      "manifest_sha256": "9d8d00503d432e2dbaa6a7acc79abd133ff72c70f0a1066df29e93666994b986"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "20ee1472e63daacf8e1e9efb29979ec9",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_A/run_030/meta.json",
+      "manifest_sha256": "60887cab8d4837dfde3279791fee4b746cf1a2707cdebe9d8026cb06926b2511"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "9474654ee94ed95d76e89315af8b40d8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_001/meta.json",
+      "manifest_sha256": "acc3420e4dffffd29c0f034b0733ceb818cfab41a7188cee00909b55a8ff4e0f"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "d09703dfe320e2243838298b66a848d9",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_002/meta.json",
+      "manifest_sha256": "0e822ab0d735fc1e7e2c199686ce8078502fc13e126d5a4ff6d6abfeb489d6a3"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "068bedaf5a643b05a17276e4a5e5f583",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_003/meta.json",
+      "manifest_sha256": "43d8aa705db6ab918ce0a8030478406b9b9dc1b749c3e7092beccf5e9c0d9feb"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "df0fcf9ea3ffa69e28d023e775d78db7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_004/meta.json",
+      "manifest_sha256": "5a88e7050225be20fbbc7a096d0713b8e475af56ad62f5d0eb98d2cdc597db68"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "5680d11e5c794c430480d4102e865b9e",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_005/meta.json",
+      "manifest_sha256": "8ba178d0abe70261ff3231809804f20884846dd2bdf05d2973e1d709be6ed0b5"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "a37a1a448331a7cfa0a8b47c92e0d5f8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_006/meta.json",
+      "manifest_sha256": "d31d0e1353a24cc3091d02900a67054a6bac7c0558413b5f24ad915bd94b740a"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "0827dbb7860f02759c354b39accaecb0",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_007/meta.json",
+      "manifest_sha256": "7dd6395ddbfb84638c3828eb047c013cfe90721e7c103b06762b6d1b6f1c4640"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "2df7c450d5ef02b84ba57fd641106083",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_008/meta.json",
+      "manifest_sha256": "2a8f094738ab64856d98bf768a2b3fa3f06f99412153545027c9f35464e5285c"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "b1ab05283d9f8a30f4c86c7bc8c56327",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_009/meta.json",
+      "manifest_sha256": "5ae68b6c0bea57d0a328090feead46bf38406454822d1fc6fc9bd4d8823c9709"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "d2fc4c3eeaaecf5a0bce76b65f8b4008",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_010/meta.json",
+      "manifest_sha256": "4e2435a79802fe5adca247860007fbd3fb46a9e5044ab31070e5211ef31d10a7"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "28d90ab2bd87ae0fb137fd72eddf1640",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_011/meta.json",
+      "manifest_sha256": "100375499d8f093448979026fdc32986ac44efa5b2527c94ddef62920f15e9e4"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "8ad82a2b6d771c5f5493e6587b7fa075",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_012/meta.json",
+      "manifest_sha256": "f0ec83e7efc2d9b031034f739da864e5bdbe53dc6e43781a214e532ed2693ffa"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "81facf5809e570da7a55a997b5e99350",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_013/meta.json",
+      "manifest_sha256": "b437f1ebb1e39d523854a88b145788c02f505235721b8070eb3b8b6aa318b04a"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "c5bd1da37d970bf7b989e7d0462422f8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_014/meta.json",
+      "manifest_sha256": "d4789792ca71b024b7b61b24b89f7e0f5ea3a850bdb51c3f97a5f59435980d54"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "1e4531aa6dafbad625b68bf3e24016c8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_015/meta.json",
+      "manifest_sha256": "8121d129c180da29f7833908a89105220dc4b4d97d174ec910b9ab9b45a55947"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "48a28d1f595053cbd8aa8b7ca885ad25",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_016/meta.json",
+      "manifest_sha256": "34e3ee4a9d1f4b5c3a5cb6fadc707ac779d9326b2ea373ea5672af75093cbd17"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "9ffde98f65da4562a9602962b69ead45",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_017/meta.json",
+      "manifest_sha256": "76a90fd1117e893489a4f183ebdad6e1c6d1e439ce83cef16d31a93040fd0111"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "360b4a284211f123981ad5d9ca5b4859",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_018/meta.json",
+      "manifest_sha256": "b8944516bded191377e81bffd1fade91e2253ab26f60249c32834014d6e004ec"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "2a6eb8b7693f329eaeef8a3b38c1a269",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_019/meta.json",
+      "manifest_sha256": "c99945fdad3b45d9e1b3b8271e0004a3930649c2ba8d167c2552d559ba4ac10c"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "b184e25b1db972adddd5b3cd5b0a8e53",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_020/meta.json",
+      "manifest_sha256": "9e693f2793b07a91380abef8c727e58bc3eb0832184dd4646df07e963f877317"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "53998b9c897c7f187e7acee642f6a8e3",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_021/meta.json",
+      "manifest_sha256": "d3bbb50af72512aa3bf6811c7bcd52c37732bbf9b58fd419aff290d76d1c3923"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "f81ea8780e415048864f577e3ac90925",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_022/meta.json",
+      "manifest_sha256": "811eb623746471bd65886257f42ae3e70244c60bdaa36b0b2309358ef433a77a"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "a8c5aa5b53122f3c8f5907c0750635ae",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_023/meta.json",
+      "manifest_sha256": "e4ace4c1bc11911b6530c5037f1592f8f56ede19542e3e438922ab6496f0a265"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "b9c53f5e6889e5f6a898b64bc68af581",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_024/meta.json",
+      "manifest_sha256": "6a73ace5f3423a707d70364c28c5f6669853029353cd3e810d22a258388b2da0"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "33d43306d7b83fcaf0e970b8daee0729",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_025/meta.json",
+      "manifest_sha256": "26a5ab93593cf118026a6bf868a4d9a4e52fdd7e3e7418b9d44f23709bb82514"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "d7d5a5d29d653154f3dac89c9decea9d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_026/meta.json",
+      "manifest_sha256": "c1ee4e78a2d888e9aac329351a4e396b268d2e53c0128f8558c2eec05ffe149c"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "9c235eb62921b844619d5dc163d3f7d7",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_027/meta.json",
+      "manifest_sha256": "b7806cfcf109a95d8ecc608d2b937c8cd300bad50e87b1d8a8d5cbcd2cc2afd3"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "13dd162f7505682fb797165ba40d769d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_028/meta.json",
+      "manifest_sha256": "d816f646d0cd55df23b1305f52f3a712ddf17ff9dbef76eb63b7188e94f9dfda"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "891c94c07c956ade44568ff5b431e35b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_029/meta.json",
+      "manifest_sha256": "d92ad42bdc13c3980f2fb51aa2a64a3c13794d4febff0c17f74fedf3c5e83007"
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "407c6ff56ed473e606d82c48d2ca4f53",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.4-mini-2026-03-17/build_B/run_030/meta.json",
+      "manifest_sha256": "8eebd3ec1c3a2bc901a0fdf801c207c007fc166740c23feba078436f0693bfc7"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "10009458507211d4f6151524f7bb04cd",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_001/meta.json",
+      "manifest_sha256": "656c6bbbfc1190a3d66e09c75eca3c58552577f5cd0c3d75d5c0af0cce9d3df7"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "961dfa115f1e91889b3673dd748cbbfb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_002/meta.json",
+      "manifest_sha256": "63b7d58897f023f5b183b39117efbd6e8a8c2d5af69e58390a70f39fc53d44c6"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "28fea52a633860c481256c28293b5052",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_003/meta.json",
+      "manifest_sha256": "63b7bcf93b25df00bb5e34fe4a44670e6e2ebe592655b1adc745a08cf2c07d47"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "a907f4ff0a69aafcb59f87295caef310",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_004/meta.json",
+      "manifest_sha256": "bf66563de37bba74889cc89916280021d384fefd3514aec2f061c48be7afcb38"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "9d00590cc3c5fccd93d7e50df965209f",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_005/meta.json",
+      "manifest_sha256": "053017e74688c2411ba6ad24adc877f7735f702c778140a023d9191c8fbf4586"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "f463e4009009169359db781993ead1ca",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_006/meta.json",
+      "manifest_sha256": "1dc782705d83bc1eec33b86bed5092e08b91668b63ff7260f7f8d6b09147e274"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "304bc76053a069a668463841cb81f78b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_007/meta.json",
+      "manifest_sha256": "2c6f44f2d49cafd19a6169c5dbbe7421673aa26fbbe718c25ac64d1f9e025279"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "5fb9d4a757bb6970060aebdd40646c75",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_008/meta.json",
+      "manifest_sha256": "a41d7710dd35019edd09803eb8304c769538b9bd069f20a47ccd10a3725c949f"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "78266f8d0afc2e06634efb8317e602c9",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_009/meta.json",
+      "manifest_sha256": "7fa83bef10e08a0ec482c4da94868fed2e41563a01d968dbe2336358499f815d"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "36d282f3d0168b5ca4bdd8081caf6eb5",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_010/meta.json",
+      "manifest_sha256": "abdc6e38ec7e86bc1e5751a36a2757c911b0f0e429d1ec8a09083ecace4da1e3"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "a53ee95360d75a5a6f15bd2eb4d19a95",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_011/meta.json",
+      "manifest_sha256": "6039d5549ca4dab791af5ca5b087337fcb70d2d520065ce24040c745e3c46da6"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "942d83cc66eeecb10f1d21679979ae2b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_012/meta.json",
+      "manifest_sha256": "fef9013fca14c7bb774a10b6bebf390676ba206d34daca55b58169a74291a642"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "b383fe75a23b7893f0aa190672230071",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_013/meta.json",
+      "manifest_sha256": "628b2e21d5154576c2afee7f35710b969cc5336daa80c09ace7ad08fb875220d"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "121dd700ce9f55b403530b0085b48710",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_014/meta.json",
+      "manifest_sha256": "ec39ddf3e388f07bef11e69100ebc8eb77c7e899c744fe044c3e8c4e18c1d801"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "0e797df24cb4dc7915eeded1378e8531",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_015/meta.json",
+      "manifest_sha256": "07b75da21abd873bc227675294836cdd16cc9d81fbda2b1388cbac42d2be1385"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "dbda0e03033edfca38b0c475d1e31bbe",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_016/meta.json",
+      "manifest_sha256": "cdb20eb4c5fc0b192c6877a059a47a982284149615c73795e5acac66a662ef5a"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "e42c0d3a4995d7040c3d1df711bb5799",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_017/meta.json",
+      "manifest_sha256": "5c58e6e8ed856d8d19692816e9e6d24d012b1c0cd16ae488f45f8ac27e138f52"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "081545f889e2ab07dd81d2881a9a6fb8",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_018/meta.json",
+      "manifest_sha256": "e7bf903962c999d0706cfbd900705422a961dbb70dc930bcdad756d54a9fc99b"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "05a5fa669c23db4199b94b0a6d0d6e28",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_019/meta.json",
+      "manifest_sha256": "be62131e846281d58262eb14c967b853bf76c5d6bf3f25e49b7d2d8e7f1d4e9d"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "5e96870c70772938c36f203c5a2fc9ff",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_020/meta.json",
+      "manifest_sha256": "612619ad8294774d4ad2ada165e5cb3905a720939987ff5d28dc0d62659d3e1c"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "81a6c58cbb36d24c71af71b2448bd292",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_021/meta.json",
+      "manifest_sha256": "0b88f3f6e6e9639b238a08682f36f793a96ac65c0a8faac138dad5b3081a06aa"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "613390281c9c572c77e7a495748d1726",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_022/meta.json",
+      "manifest_sha256": "9c9383dbc3d4782806fadc93e686c7600168d84d39736829fbe6a3e914d15aaa"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "79fd8f01e1e11ba6d9c331c6a8954101",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_023/meta.json",
+      "manifest_sha256": "0ced6f629f17aff9282f711f1fcba5a98dd8b19957346cad94a169c963729770"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "90793a3b30dd4e929495ff57ecdc14fd",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_024/meta.json",
+      "manifest_sha256": "d83e82acd7c911e4eb554c9cd77af09691a534c1f7091eefa8c4f25e0de2d195"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "80d548d1899cdb607db34d43a918ac7b",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_025/meta.json",
+      "manifest_sha256": "18b9a855e6b6cb92496ec87177a4e182135f6a0539f94e30ae61b25294939334"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "e8f16f8d2fb8dc69a1ad0904a7a1c022",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_026/meta.json",
+      "manifest_sha256": "bdf77f1b0856d6aab2a36518a4be28d1a099ffe4415584e55c94bba7910437f3"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "0f84c3fcd28b4d4ca9a83d29df9e01f6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_027/meta.json",
+      "manifest_sha256": "44f124e16a63f98dd556f6d6c67ed98a4a51bd56820ac2eae67108a1a179f3bb"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "9f11409385abc60570851de33361bf7c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_028/meta.json",
+      "manifest_sha256": "4e5e0aac60b4fe9629b7cebc33fc154e9e9401548508bbdfdab986b5820f05a7"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "02ea32f888530cb02ed33a907cf67d48",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_029/meta.json",
+      "manifest_sha256": "b470928b45943159364ed50c69228e4ac88f6016d09e8d888cadba4fb1cc4dd9"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "ef69bed705288a7c2b2df968e23ef9bd",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_A/run_030/meta.json",
+      "manifest_sha256": "0fd0f65ebc539070d4aee36e961d7612946796f0db6a787c4e9b26c6505cd5de"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "d5a16d200bf18cb5346f13af0380b412",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_001/meta.json",
+      "manifest_sha256": "0b0ad1be09266782594b1c1dff1c17f27851199f183a8f3e46a7083fdb0631f1"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "4ebb346494ddb95cbbb6cac239cf4f49",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_002/meta.json",
+      "manifest_sha256": "2d47033ab0f2b3911d65c8f50d8432acc844e1f8dfcf83e0b87cd5be094acc0f"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "955e03914282b612344ebe22ecd311ed",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_003/meta.json",
+      "manifest_sha256": "89bd2b894fce200a5b08d57bb21e8b0a59d192f3424f749b19d564fec89dce3b"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "3133155efaeaee0a70de47a03b61498c",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_004/meta.json",
+      "manifest_sha256": "0317288ea9c1ab3f2145f5ec561c1c3cea65fe052c29ef27ef55f5d97c8841d1"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "c5f7cad1585f47abee8317e1af51d542",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_005/meta.json",
+      "manifest_sha256": "af4cfd03f4f7ac9ea43194e0f30d06259f5459b0d7b6b9cfc341fdb2da376eee"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "05d08b6668b68fb4f3621fe8dd0e32c9",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_006/meta.json",
+      "manifest_sha256": "92746601f6a5846a28d8752cb8e89e73f7d6296d324c0a9f52b8a7954e49a4a6"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "b7759c2c4cfe1dcb770c7b2b911b4b43",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_007/meta.json",
+      "manifest_sha256": "9d414e1c2f67d420beea521080a887e9a26157b9d2f43ad916b4f50de8260376"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "281be1eef70663faaeab148ae48a8668",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_008/meta.json",
+      "manifest_sha256": "ce8c4fe3f2070e6d8f8919ebce27fccffbf4d7d07f504f3f400eb99475e98b2a"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "d8ebed2027e2accb415c8f5e642da355",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_009/meta.json",
+      "manifest_sha256": "1b25feb35896d506c0ade702761779d2ae48df07cc7dc749129483bfd7671979"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "1fb75c3551526b40f065406c521d21a6",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_010/meta.json",
+      "manifest_sha256": "4d15b16f8b0d9a7296021d91506da04b232b495fbae9fb3df0927d6aa1c4f6ae"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "ad55c72e946cc0ce05e82213939710cb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_011/meta.json",
+      "manifest_sha256": "79eb9a7517e421e3318c61971904659119ebabbda63a180b5ddb0aecbd4bd3c8"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "f8c2f31a6c4f2ad790bcb1076eef0b82",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_012/meta.json",
+      "manifest_sha256": "9327e280cd46c2666aee6bcfa5ab4ba963fc396e155fed3f6e8c1961c2dd1c3b"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "d5e6b76a9dcc218e8e2a0b8a5b1ea358",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_013/meta.json",
+      "manifest_sha256": "0043d3e31e6d6f60fa5364de4a56530d2a27f8091e5fa0400d434ebd9066478c"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "f474481f16b506f469a5cee7e0b6a5e3",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_014/meta.json",
+      "manifest_sha256": "cce6fd2392710786c219da47ce46999d90916cf8fa30578623a3645b59bf670c"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "c4000b797c4a2ec439a22f940dddde54",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_015/meta.json",
+      "manifest_sha256": "325682362910ff9b0250c83afb21dc61d8cf36b1d09f03b359c984d0e3e8a210"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "80be202be29112727e594ccc9309581d",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_016/meta.json",
+      "manifest_sha256": "1da3c725dd832afd16dceb5dce53f0efd24279ca3518cdad6f6ce8e35bad44a1"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "5742c7860ac70a3b29429babbbc08d97",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_017/meta.json",
+      "manifest_sha256": "c277a244ea5f2f4b43e907f23764f9249c04876209216db2883c18d47b6d5f57"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "a95b52ec85437feeb94863ab767ff8ba",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_018/meta.json",
+      "manifest_sha256": "5f355838aa1c5cf1b03d31c5b8de1b0a68934b3f9779ba105f1ada26540494b3"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "6907cac7ba297281051961f7337d062f",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_019/meta.json",
+      "manifest_sha256": "82a897d3c39532cb36d31168f6ee304bc82656de3bc9bd9513d883aca03f7807"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "d151a94fb2d4f0889972cf13d3ff2c71",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_020/meta.json",
+      "manifest_sha256": "7c616d14383ecd2183b70f4dbd23374311d7402e46328acdf0b3126c59a7ed32"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "5e840eff203177aadbf50353268409ad",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_021/meta.json",
+      "manifest_sha256": "ac80643d38f8368052ec2555037096b912171c9127457586f4f318df9c161044"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "1c2981cff9b64a8d6e6a3ad7a96885fa",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_022/meta.json",
+      "manifest_sha256": "2a1651c38e14f2dffb253059e4ca9405e882fbce2a17e825ef5b61dfd3ba3965"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "8d3ae621e8c8884f5c663c767ac22953",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_023/meta.json",
+      "manifest_sha256": "98b2e0f34a601755f6e2238713a3b6c073718f53d7e7becfc38ec179798a79df"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "3e44fa523008f1c4fa3e9dfaf32057d1",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_024/meta.json",
+      "manifest_sha256": "15ee999124bc6ca7f250f7857033d11702596aa2beda830521c327dc2325f2fe"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "cae23330264ca4cbb483834e56a3a2eb",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_025/meta.json",
+      "manifest_sha256": "1d7c8516df55e6a7788486c17910ae44f5a29ebebd04f42d1bc1b7e61f6b4e12"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "fdefe2dbc2133f426c65c9cf1b147ec2",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_026/meta.json",
+      "manifest_sha256": "26ff0e44a548cb358453ff591c4ca6081044475a23a60c9445648c1aba6cf983"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "543d16dac052179344a044cea0596399",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_027/meta.json",
+      "manifest_sha256": "e1a6f29313b520b2e13bbe033bd798a7af68fd068435376ab4c9f6f78053e369"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "407fb4098cfbe6b0c8c491283cfc6472",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_028/meta.json",
+      "manifest_sha256": "322b86980e84b055c1e01b6b5769d5d0de2d96800b20f709abd7fd1965e38b94"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "6d189e72cafa45dc9a53071c01ff5714",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_029/meta.json",
+      "manifest_sha256": "7f71670ef02e976f6bfc6a3a2983fb1ed78403e6d23c7b47ebe252e66b796391"
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "de08b7fb1e7ee3cbc288f47cc629cf74",
+      "meta_path": "experiments/EXP-02/main/runs/gpt-5.5-2026-04-23/build_B/run_030/meta.json",
+      "manifest_sha256": "f1a0e8df070a2196cca7b06b3043d3e2c913be5d300354acaeb20b6ed556c41c"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "bf3a9b40b6ec2050391c2a8196ba8982",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_001/meta.json",
+      "manifest_sha256": "d18d6a8cee80831718b576eecf2319cb178ee04d6a1aa556d545ae3cfa0f4fc5"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "7b851e56588b165311377907007ff090",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_002/meta.json",
+      "manifest_sha256": "9b9a18305e401fb6dad18e5932ca9f75bbcc68fb33ce01a41d13cd6241d232fc"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "53c48cf2ba8fe5cf84aa12f704a12b4a",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_003/meta.json",
+      "manifest_sha256": "ac6a3b1c1058b1ed8059edeffca8f5d77107c77a20f1c287a8aa09a3450306c1"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "40e4356d2edf405cbc07cf461d16d277",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_004/meta.json",
+      "manifest_sha256": "6864094dd0cdb5a47fdcfbdd6bebd17d5d57d4ac07a6d474da4432459933cbc3"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "7d7078e6bbc6377f47d0373a5c6e45b6",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_005/meta.json",
+      "manifest_sha256": "ceeea00955bbd24751c864e4c20e079f23e133e76989d07a4bf5090e1bde0f36"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "5b75f3f49ec7147b48fb25fe356f4d65",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_006/meta.json",
+      "manifest_sha256": "6f9a10163325dec01cd1076d9936556882fc8722f85f99afb9b2919bf0f71273"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "62da1bea84271a7962945d62db2b8005",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_007/meta.json",
+      "manifest_sha256": "51ecc9aa9901441e973d5a8d0f3c023dbcfbb8b021447957e9d2713a88817a9b"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "cb9abff8c2f3890fe77344c9264b068d",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_008/meta.json",
+      "manifest_sha256": "d046a0cd3b315bed12265ff3996177046a3390355a0b844be39a3789e9527ff4"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "463b90ff4b76761f381f0e1296865edd",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_009/meta.json",
+      "manifest_sha256": "e9620c2de28be75e84251d8577bba42afa531658e5b5ef6820e09655a89681e8"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "2150f36fb278f37db4604d0a8ec931d6",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_010/meta.json",
+      "manifest_sha256": "6a2f19abb8c830f7099e7c18903bdf198d0580171599f84ba99e92d0b5da29a6"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "bf006a5d1ff910fc773a902e1c0aa45a",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_011/meta.json",
+      "manifest_sha256": "8bd08c9a551f3b536118f6c31e583bea12f02c0ad1649686fe481cd628fe21e5"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "260f2c47f97b9285f21fc89c7d451de2",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_012/meta.json",
+      "manifest_sha256": "cc6ae7ba24d891440e6787736338c02796895e34d5712900f0b39e3efd5641f9"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "8f1410397cbcdd69e298be876a0aaf32",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_013/meta.json",
+      "manifest_sha256": "623944b7e28fb93dc272ed6371f4c25065bae010efae4e36b204c181ab5e38c4"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "d0d4a4a85e479b34768688e76568ea20",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_014/meta.json",
+      "manifest_sha256": "e272e604710916f3c3ddc3ffc86c35448c1dda19087ebd82a5b4cb3ba6b8848e"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "4fc942a5faf9a31c29e1dbde9a927fb1",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_015/meta.json",
+      "manifest_sha256": "a22813081e6c8c5d31fc4392b15db73d3a6c90d5b6ba93033429e0ae4c53306a"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "75a80b63b9b069baafc88ca5b721ed8a",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_016/meta.json",
+      "manifest_sha256": "3a54563c47a035dbb1bf3241544fb126e51f633f4563c0dc45f83ac86fdebe02"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "d6bdaf67d9d3afb38054412fc839738e",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_017/meta.json",
+      "manifest_sha256": "50e0c407afe0f12250d9953d50fe0a0150ce6dbd7689db8d3b0621f69885c6f6"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "6702a8e36f7c1de5e4b3f90446af7267",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_018/meta.json",
+      "manifest_sha256": "160ab8e2f0012b9388d3612d4be7ff932b3234f333173f5abe9a6634adbaffb5"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "803de7e9028dc628b02a93502087c20c",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_019/meta.json",
+      "manifest_sha256": "ae6e42faf32b4bc16c8cc49bc77aa9f20ccd7734a59a994f6ddd6776162ffbcd"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "95bdb8884aab46853cc30f67acbd2f3b",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_020/meta.json",
+      "manifest_sha256": "d2b4455696148c66bceb5e2235661374412a91430bd9997becdb5ed94ec34182"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "2e031b6739e452ea1bbb9e93aebab5f3",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_021/meta.json",
+      "manifest_sha256": "a0d6f3843fec7769b3d22005e684721e058b7c6b4fe744576933a9acb2a00b63"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "4ec9cf48ce3d8f60e71ba641dd1e76cd",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_022/meta.json",
+      "manifest_sha256": "b3516c360b6944a8f232d1c1b23ca12d37486bd5d39fd3c21298292ab44d3e2f"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "84a201abda04aa71c2a9082d7ded56dd",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_023/meta.json",
+      "manifest_sha256": "4ac3b264337fe77b34672251da0972b9076d234aa4722517a0dc467df77e6507"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "0edbf1525b411be3a8b80ebc08fbc4df",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_024/meta.json",
+      "manifest_sha256": "5608897757bb4ccdc7e76d103f3e796e0b7c6be0e0848f13a6284c8c451e6cd2"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "237df22e0ddce15452cea25a33e2f32d",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_025/meta.json",
+      "manifest_sha256": "a8383bae11762cf0775ea688df4a65b1afe3e93b912ae468e6663b22849015ab"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "e32c901eaa233703df7eb568fd485a23",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_026/meta.json",
+      "manifest_sha256": "97d4bcf69cb5f0efc73fb2bf015e10c79f02a24b01f66f1be29a663b159c2067"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "7aee5691ae01a5a3af112bb779a33c04",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_027/meta.json",
+      "manifest_sha256": "e881f0bf0439b80c491f95c3c3c7f955e1ec6adeb5e7e81d8bab1180d6e4d0c3"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "0be022aa727831400229b4037a5d10bc",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_028/meta.json",
+      "manifest_sha256": "e416738788101a2ba2ad6808e50fb11dd4ee15782db26841e3ea112fb0ce55a4"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "26506b7a3e40c875de979376e89fd29c",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_029/meta.json",
+      "manifest_sha256": "e2577249ed9b904cdf1dadccd1c1ea5f11550e37c7b8cab0b5c6d5b9fdb3e60b"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "3e2801442a85a1a3b5e8c7a69fa88b0a",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_A/run_030/meta.json",
+      "manifest_sha256": "e825a920631ebf3b3986092b7420571c248931404e7b8ef031125ff22323e55a"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "dcbcba9a8370ac48d547428b0741dfd8",
+      "meta_path": "experiments/EXP-02/replacement/runs/llama3.1_8b/build_B/run_001/meta.json",
+      "manifest_sha256": "3b1f5e213655d1eb94c631c15519f922ef4eae2589822c63c89a9e5cd1e1c92e"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "63dbc6cef4e5e19f7e15f4358d149dd1",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_002/meta.json",
+      "manifest_sha256": "1d1dfdcbb53779be110adfd6b93cd77f541183efe2b905bc367cdee96d205e62"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "ba1188911e6270e8bf07f1a4c77d6eda",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_003/meta.json",
+      "manifest_sha256": "cd3f3f30022e6c2dc802f2422f07c430e6b79e268d7c7e6ae3df62492a32f219"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "8f2ec86a073c6a6ab261c9709cdb43a7",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_004/meta.json",
+      "manifest_sha256": "585065b08a6190bc8ef6474dafbedd0b406073cfbd20bc67ce8efec6dabcc181"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "a0f5f2fba6f13823424609606a6062b5",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_005/meta.json",
+      "manifest_sha256": "933552d24742b4707b7362eecb6bb39347345467c704017d6be41d0ee09f8f77"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "856bb5e62f99a611d64817970ae21a6d",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_006/meta.json",
+      "manifest_sha256": "f7ff58cd44afa104db01930ae18c4d9fa4c6065b1360dfbc1cd9e3ca7939f61b"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "1872c442ee3daf355b9bd3c89611cffa",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_007/meta.json",
+      "manifest_sha256": "b8333d9b00ce2940a28765f8d04e223edbc5b1f79014d691d34ae64551d143c5"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "2272ab13d3eb22a4244a745c1aa3aeb8",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_008/meta.json",
+      "manifest_sha256": "3be6edf177b2e8a6d3c5289776d341e30af672d911d1921378368197efbabeee"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "c8300d89395346eb0f43867cd34f29f0",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_009/meta.json",
+      "manifest_sha256": "479ce5dcf6ab62a2bc269de321519bc990309a93a9fa255ce20eca03f498fea4"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "0bf6c9157b8a6e8137bec53b82197480",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_010/meta.json",
+      "manifest_sha256": "708281d4c28b2466aa6f5fac8eb14d39d8159ff42af64911f2b12c91f6d2fd79"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "9eb59409f079f32b8f96c00038cd09cc",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_011/meta.json",
+      "manifest_sha256": "138121b5fb410e226129f8b52224e7cdf50a1980047f2b95f73e4de83be8b1ee"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "18eefa1108d6681b2926f197fd6fa729",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_012/meta.json",
+      "manifest_sha256": "f6e845d9c88b9c7526fe4cd3c9f2cd1dfccd60e06f9012841b3bb94dfca9fbb4"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "fa7cdd2d7b338bd200ca62ddb99d2aad",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_013/meta.json",
+      "manifest_sha256": "4d86cce9a458e3b7078d92e3ec32d7112deab4bea8c26dd3755472bff1aaad97"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "a32b495a2d5853f94b5d0c8ebc1eb66a",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_014/meta.json",
+      "manifest_sha256": "bb7506fc9d4d24dd548bc23329ac7dfcb9d8fa404e5878a0a744fc683e401bd7"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "e0f2261d5cc15de2cbaf0bbf3079bcd6",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_015/meta.json",
+      "manifest_sha256": "76bece69b4b1729423b3e188dda22c2529e2c752307f9b3caa812d20b5fcbb2b"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "d8e61b7ab4b5c12f17356d15c4346077",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_016/meta.json",
+      "manifest_sha256": "0a7533aa2fac9a5356a85a2076fa1839623d742213a0fef7cfee4ff616b23bf6"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "5dd9a6e64599068dfff984144eef5f6d",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_017/meta.json",
+      "manifest_sha256": "e2432e4342f4a79ea5774bd5e17c293ab6897bb3227664a8e74a71571a58328f"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "6bc629698e24813248c2e418361681ae",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_018/meta.json",
+      "manifest_sha256": "fa141d66990ab7aafe1b993b996d9c239a752a57c3b525f82213e30f71207e6a"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "eb15b63e255096ba7ee3790f8649d7bf",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_019/meta.json",
+      "manifest_sha256": "22ac776f4c40c910aff5ffb907055d5976add717ad1c0eb6ec295db29dcfa5b2"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "9b48a70f41545937d7ddca774eda4782",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_020/meta.json",
+      "manifest_sha256": "9ae339f08fada80965ca9b13307e23576cf13333f85eb9d0bc25f96cb35e98c1"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "8b1e39c4c669ce5a76dbf1fb52ccfdc2",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_021/meta.json",
+      "manifest_sha256": "5214f1d8fa36d32e0f2f7ded68b6ea9e29587c6659b7142998908b2366851650"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "2138fecc7306127953da7efbd70a1182",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_022/meta.json",
+      "manifest_sha256": "9831173101f28712986a116b49397b68cb387cceed672f7093283eb8f88455dd"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "69aaa9a35ce2a7bd7c539109f2a4d095",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_023/meta.json",
+      "manifest_sha256": "44b23c88b2112b890f21b1bbfc141d7e09a30582e86c03f19072e17c558db143"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "ef76cebb56629b0495a117fa9b52009c",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_024/meta.json",
+      "manifest_sha256": "cf8b0bff3dd822588f414807daa5f258617674fe54405a4fe6ba354e254443b8"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "475b0c89a37e20dae809fc23748cc5fa",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_025/meta.json",
+      "manifest_sha256": "c5926f8d1fcbaa3c0d8c1519356bde386896b1b6b367c276fe0847d8b344acb5"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "64876e4e58d08955e4f4fb0a262b5335",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_026/meta.json",
+      "manifest_sha256": "833c73190a45f00854f69597155e9753257e3c23398e431f2a1d1c54120378dd"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "f54f0add50541c3c0eb29902c1d49c3b",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_027/meta.json",
+      "manifest_sha256": "0171f19cdf644e1c31b27b42998f09faf7a66fcf12c4bf82049a2849362208e2"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "e3458409149273e75a95da7157119bbc",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_028/meta.json",
+      "manifest_sha256": "d35d1c8e028163193acf329ca5c208bfcb2b852da00b939754b9513fd855fe8c"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "5aec441ee22143a6545b10140a6c3f32",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_029/meta.json",
+      "manifest_sha256": "e6c99e255e2d41b3cc465b52935247bde7ac3832f253e6f468e824992d164169"
+    },
+    {
+      "model": "llama3.1:8b",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "37d563ab0a14f77ed3cfb6b94bfc388b",
+      "meta_path": "experiments/EXP-02/main/runs/llama3.1_8b/build_B/run_030/meta.json",
+      "manifest_sha256": "b4ace620e741dff8cd16727dc1b98c580b052979c8166f7f0d42431340288451"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "5b3bc863cdce40e84aff7e2af2f20bff",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_001/meta.json",
+      "manifest_sha256": "5b684a560fd08e042c75050bbec1e37a87fc963fb5edc4a2e80914c7b98cba9f"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "bd08bf82541ccd99a474768e24cb2124",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_002/meta.json",
+      "manifest_sha256": "1cc181d2bdb45aec4b8c4912fc50b00882cf0c3dcb088891fefaa743779526d1"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "5e4a56094e5c22270ef5f20ea1affaf8",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_003/meta.json",
+      "manifest_sha256": "1eb1554092993c6d810794b791b555ccf71f48d05ede4100acdb3cf85cb9d4a4"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "af2e860466ee02f27312858e6f230201",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_004/meta.json",
+      "manifest_sha256": "0eed5b2dfd2d0f67459fdd162b9d6606a5638ae64db3d66445aea4ecb4271b59"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "bdfa0e6943b804c7e3849f31590da905",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_005/meta.json",
+      "manifest_sha256": "f9f566cef9f3a1d7bbb1d94be99dba557306a38af32fb47f6f40d228149ce955"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "8df79e169f4263e11c3f2fb1a2973801",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_006/meta.json",
+      "manifest_sha256": "3bf08efde4d925d6934e797f42662779f5554036f722ea905ffff9e5b8a45739"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "061c1f6f0259f56352beb05d0364c02d",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_007/meta.json",
+      "manifest_sha256": "0c1e46906bf21038086c983a0b91029b122b7fb7fcc7e1a1b00fb67b7da5ff88"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "63defa3ce9a2885668e5545ea106ee55",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_008/meta.json",
+      "manifest_sha256": "737f2db143b89269d1766db4be2602f9018a3cd9243d6209b95a429291c66a25"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "ee6892f0311ab1db82d299e3e4457b95",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_009/meta.json",
+      "manifest_sha256": "9e71e66a9a3fbab084d7d06310ff5acd6263d75c34f2d56dab769d4b116cc759"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "82775bb7adefe9696689f7c67621e3c9",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_010/meta.json",
+      "manifest_sha256": "695747fd47a7bad7c1f294999f4e70e2a511f8c7740c57ac09119ac1e4f6a753"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "8eb6e0410c2eb8d7b7cfa35dbfa6b582",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_011/meta.json",
+      "manifest_sha256": "4f784b2e113e6502ef0e1ab3d63fd46f7deb17caa03d89d7236830c068ca1c53"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "854071c98aa47ccf64687eb8ca4a8531",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_012/meta.json",
+      "manifest_sha256": "275b08ce23309b53125be1e65f34cb8477764356d3d26cacc1484aac6ad318c5"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "942110c2060e815003fe72f2548bc16c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_013/meta.json",
+      "manifest_sha256": "2e584ff44c80e67942c5808e4fc15f990674d40acfc28ec531bb94c388de8e62"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "154e531a138a29140f4b1ad64127439c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_014/meta.json",
+      "manifest_sha256": "c8cfd8ef3bd6ead826417ed3d433e62a6b640978717310b5725e163f9281428c"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "908033eb868fdba2ac292471698d024c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_015/meta.json",
+      "manifest_sha256": "5a9e7432234f0e6eb98461307e3d3c37d4f04d7e025324f7b351eac6917e82fd"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "4444846a27fe7c144675c15b55059b4f",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_016/meta.json",
+      "manifest_sha256": "bbf2659b2c7c6bc1eefd583ed7cd60e918d68766044c86c5e98f478eb8fb9efc"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "1a18e643cc10bf6621bd05747c0af36e",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_017/meta.json",
+      "manifest_sha256": "1f3c700221a130759f4a3b3eace6770d0dcaaf18b21e48f682d4078e313d769f"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "e64207b2e74d9b5aa611802d32e9834b",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_018/meta.json",
+      "manifest_sha256": "26a70fc5a746caf9e409216e770466a8f2484070e73de9b8a09066e004d1ec79"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "6518a24f9cee9f45c9fa0e13e0a7426c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_019/meta.json",
+      "manifest_sha256": "9c3c75bcf417f3271d3f85a5db1251e2f68974fd899fe1f1505cf68b0685df5f"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "45ec4a62668fec3a05e95aa1810428dc",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_020/meta.json",
+      "manifest_sha256": "73922b719c6853af8e6141df20ecc67ad9fe5acaf2498293bface3321d48d7ef"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "d6df29be7d6b9b2ad499c44d403ce644",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_021/meta.json",
+      "manifest_sha256": "d7406e28a334bcb9097b79a7bb38b8c9a095a18682087791351c82320245e5a7"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "9f6ec942a001b312e9e301458ba6b036",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_022/meta.json",
+      "manifest_sha256": "52c844e783780a85a31aea359f53db551c171edce053be756a34bcb6d5e4351a"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "1a47b4a4ab8b65161c65af21cf77d9ae",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_023/meta.json",
+      "manifest_sha256": "8a70d7335ef0be86d794574bdf950f9564d112ebd4ae1e0535d829784a66a050"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "cd390592547ed54d06e917d566176e4c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_024/meta.json",
+      "manifest_sha256": "4b1cf432582270030fa947fddf2fb24dd75e2fadf4a6be9f414b48554f093e5e"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "d4af722558a0673630dfe333fba4e58c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_025/meta.json",
+      "manifest_sha256": "e236f6bf3cec8f880cd5728520cfe8251be3b8015ed26c9ded5804b72d1b7837"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "bb977e3d6bc8595a02e293dd60c17ab9",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_026/meta.json",
+      "manifest_sha256": "332a8fe4a8f8247239f1811290a370adecff0f387b88ddd37d8ca839692e00e7"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "b84356bd4f35f9b1efc95b9c9b0ad774",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_027/meta.json",
+      "manifest_sha256": "43775d385e2a09737ddc2f71cd47ba52014a2a74762d44ef97fd841ac9d61cb2"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "b5ce6d8ed0713c761a31175e9969ed5e",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_028/meta.json",
+      "manifest_sha256": "8cca0a0e7f9f95877515cea2e3c419d75dec11514b46ddc9f44ae9ce47da45b9"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "6bc6afa9009a6a0622ea4736533fbf0e",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_029/meta.json",
+      "manifest_sha256": "4a1db5d96d5f66db184baec8d5bb4c83976b4c98b9cb2011c4daa629b8415579"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "f6f01399ab82b6cfb3d3123173beb7a8",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_A/run_030/meta.json",
+      "manifest_sha256": "6fe6890071ebcf7ec120fe429aa780c1c71807d05a48304a4f6e1d7beaf5275e"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "7e3575a87058ccbede686ec6c46a65e8",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_001/meta.json",
+      "manifest_sha256": "f67825a8b728e513e6c8dea2f7e1fe7c13577c254c5d432b80f4bf2418326654"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "96a422e1130d7aa746ee69c62a070dc8",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_002/meta.json",
+      "manifest_sha256": "47743d0b3dc82788a09ad321c6dff8e57f38486ae87369e5f36f1492913ff0eb"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "8f6944f52ecfa5f03e25f2e22799eaa4",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_003/meta.json",
+      "manifest_sha256": "95eb90220debfc4574ebfe23a390c594070934347024e7de08b470074502052a"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "385f9d0a34391d593da8f237374c5f02",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_004/meta.json",
+      "manifest_sha256": "54473b560ac83d1be92a1f8db798677f743750764f67488367148f18d01decb4"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "e5ff0f5b94ea6cdb2c7924a3e5b31eac",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_005/meta.json",
+      "manifest_sha256": "888e2f943cc9412f835dfef840b39a3d99134f736c8441e51f825c01180ef6e1"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "521897c74fa648aca31346e165f466a6",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_006/meta.json",
+      "manifest_sha256": "9c38b4ea002c1e60751adf3804fd677e548e368900b575af3148358431800f64"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "6300291b431c527d98cf4f369687a815",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_007/meta.json",
+      "manifest_sha256": "d7e3fd80d4577145dcce4235876730e889b08d32a9ab9f5508ecf2f2ca7f7c3e"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "1460b02b752c6657c0e09331411ec570",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_008/meta.json",
+      "manifest_sha256": "84c4fa39bc1a2cbee1283a4dae16794e08ef3ec015f6471e4f0295573209e154"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "7bdf66e59d8a964578dbfafd13728f51",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_009/meta.json",
+      "manifest_sha256": "84caaaf6f5c533f7f216b4b957f7ab346ec3c2d144ffafcc1c1778d01d26cea5"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "60986b29e2c8345b833f7893192e72a3",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_010/meta.json",
+      "manifest_sha256": "8077c43dc8b886d25a355a07e59d9f4cf6e93de2ceb789646d4200f1e9cf4894"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "457e62e73a4e067d3b290718567a3681",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_011/meta.json",
+      "manifest_sha256": "129e1a8af9c411a0d8b5a67e560d9851ad9fb38843872abcc0d9b55be6be2c85"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "f1b74f6a70325f93cf67bf79ce3239b6",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_012/meta.json",
+      "manifest_sha256": "a68edc428c2ec1d629610d26974baa32bec7b990aaa52dc60a6f1d11a2a0e624"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "7a1044d117090636e8814e7729484902",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_013/meta.json",
+      "manifest_sha256": "2163acad0835ed2d95c00465ce562791a5414ec7e04469bf4d9b682c5e3615f4"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "5a9b8da1b55c4b4e581aba3c377b308e",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_014/meta.json",
+      "manifest_sha256": "157ce68a258a6328d3bc16320571fdb124ba55bd97889792e729143f2a788532"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "95a9f4b7bc109d415b74a072cfad271f",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_015/meta.json",
+      "manifest_sha256": "459a5c99c5660fe8f7d38861aec72267180d4d06a6a04e93922817ff1f4d8bf9"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "6e4eddbc788652c2261c0cb9e58d49d7",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_016/meta.json",
+      "manifest_sha256": "0d0129d8bf6df298e3cbd25c3424fd615d432262699bc5f46afb8d724d5f5dbf"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "93e84f397184da5953df46bb43a57a6a",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_017/meta.json",
+      "manifest_sha256": "3bc5459584983416c1eaa982c9ba2939041883e8f6285415e113b5ceef76494c"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "0cf606e01db6cd7c51076112b5c61004",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_018/meta.json",
+      "manifest_sha256": "fe178c5d027e52e6603f65e87a86f5448355b494de47ae24cca232456b80180d"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "f209973454b96a6906663164b4a2cca0",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_019/meta.json",
+      "manifest_sha256": "20d88beedf632e6be4eda973690c85e621662cc0b205021023683e203644b2c8"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "708444e466738e298a4f90c4454ec884",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_020/meta.json",
+      "manifest_sha256": "872603b04aec00302aa996c18253244e91e56c80724ec0768712e8ada95af74b"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "265b24c3397e91e1362dd1b7ede09d4d",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_021/meta.json",
+      "manifest_sha256": "203153e2e0a2bd7438b14ea72408e980c048f5ee11e12a9e50fe5809ec5ad6b7"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "3aaf72f2393565d94a97aa5e07c84b67",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_022/meta.json",
+      "manifest_sha256": "7eae021e381fa05f14aec44923d22fc9084bd7b7011a5316a4b72eebedf3e4fe"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "2e9d78a51ca452c29fa5fb8e35f3d81c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_023/meta.json",
+      "manifest_sha256": "5cac16c5af5307098dba6f42ea17f2ababc1e09bcb0df2d4d5aaef2b6e6ab7db"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "40fab7bfd339fdbab26b6935ab25d239",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_024/meta.json",
+      "manifest_sha256": "b160de41d25501f0a3f6081ccf27ddd4e9250218671a0828005ee70724a520f0"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "67476a05a794931c220a28e3255e768c",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_025/meta.json",
+      "manifest_sha256": "59c766a9880945b174efd1ff28f4a0dcfd268f12979700d7194b3d5e42eb2f84"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "033dd4a01d9e616fb6fa385f132ab640",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_026/meta.json",
+      "manifest_sha256": "cf9259a22584b3bfa0c48c12928cf297bb418ff9a0e5120c9852e79bee6fabf2"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "d3e6645003803ab855ee806cf5025873",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_027/meta.json",
+      "manifest_sha256": "a58ae33d04293730606f66548e0070a254a1575b0902a3fb9d8c746b88a9c4cb"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "34d3e1b1ca012cad9d29a66c18f40511",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_028/meta.json",
+      "manifest_sha256": "3c8cda0728bd438276e8f7c661cd5ac590706ecd7df8d5edde5545854fee61b1"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "75837e64fbef2b83a27fc5f817399b3a",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_029/meta.json",
+      "manifest_sha256": "416909e8c76fe0c9d2a5ffbfaf262090335871eb16e169110db933106d885af9"
+    },
+    {
+      "model": "mistral:7b",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "b57871ad549fd59671d2acfee0372eee",
+      "meta_path": "experiments/EXP-02/main/runs/mistral_7b/build_B/run_030/meta.json",
+      "manifest_sha256": "7a8ad3e8a7ed17290a9788b6d0568a812d7c7fc50b96b0063f86a4f7d5f60367"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "8cf8298e6137a1a05c85ceddab1ee600",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_001/meta.json",
+      "manifest_sha256": "4d4fb3bb2cc40656f0fb4ef780de722a0fb8d5231755fcc963482cbfe9f34721"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "065c8aaceda660c3a571cf3d5ee8df78",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_002/meta.json",
+      "manifest_sha256": "7998859e9340f5801c8de9847f36dcd5a16ed3f7c8b3fc1d26e8705a03da79ba"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "e7fc455816c5cbd9e1b25b2e32303a37",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_003/meta.json",
+      "manifest_sha256": "c2a76449bd768fe0f1a06cb7862a2d209b22d4f2102bc4f8281e00d29600412a"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "a3f0065c2681dbc1bea3e5a90207a94e",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_004/meta.json",
+      "manifest_sha256": "93c05045999b069ab3c5da0ce44fec0e61c558f7d1ab587a1846429984156ddd"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "745fbb0746f930f7e01fe535ac502fbc",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_005/meta.json",
+      "manifest_sha256": "45f019997d1d5afe7c638f5260260019930bf989563c21068790890beb941dab"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "180a8253a392773790f3b9638cb90b2f",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_006/meta.json",
+      "manifest_sha256": "591b51ea7fb43a6593908365062017249d910e9c2dde7cca5b7172d646cfe5bd"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "8470f99691b43658b5c0831a0e089679",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_007/meta.json",
+      "manifest_sha256": "dd32a860caf04a3d70ca8d3c01f245317595f957866fd35387428edf552ee524"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "f34b3ed5a371d8479434f28c845723c3",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_008/meta.json",
+      "manifest_sha256": "797c80940ee8019846e8764aabbb7d6fbb404bc8078f06d9b5796126c20460ce"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "06b448d9b1a34f379e60dae523c94cb4",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_009/meta.json",
+      "manifest_sha256": "511706dd51c0b25ea6e0ccafebe1d0fe81aeb4e4a35e429e1fd22aaa7656f54b"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "7df9454d5fd3b721deef177e1f4d512d",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_010/meta.json",
+      "manifest_sha256": "ed883599eb5893a9690d6bee3c29acdf1453b4505bffa3a9b413f7dfb6406256"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "c5501e2f008f375fb0f76669c0e5fb66",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_011/meta.json",
+      "manifest_sha256": "0d029f6e3c4aeb4230475a9219b95446a47c10225d371b24dd97c2fe40136d37"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "d5a59bce0e5b73a7d8d78079122e1dea",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_012/meta.json",
+      "manifest_sha256": "c41dd435f85425b8f5cf21360430da985b079cc7e4e49e20d574fd1ac38ca290"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "596ddc6e3b71a1f58bc35a0526b695d3",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_013/meta.json",
+      "manifest_sha256": "d84adce891ea9c2fb32694231b0db36ee9cb52b8e186c99e5bd1f216664ba586"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "aaf9878618dbaccc09b26869939c2f28",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_014/meta.json",
+      "manifest_sha256": "767a68b3ef1b526c3d48ca59b9e4f86b75ddb9013b08563053d3e5deba3deef0"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "53f68850737299cd9e670e7b33a64d83",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_015/meta.json",
+      "manifest_sha256": "99cf4d03efe72f364f5f99b0e3f225cc73660c0ed0bb66e8dbb4caaf85ba08a8"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "c0a4e159a5d9cc114c41749cb416aa4a",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_016/meta.json",
+      "manifest_sha256": "8bbacfa725996a7fb29c6413e6c03f927bdb562e9f224007c6f4ddb5eb92a728"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "70e95c98c8968f64179b2bf6e104e5d7",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_017/meta.json",
+      "manifest_sha256": "1ed2e8b727a1ec33987967b38d4fcd4f4c7c7439ae228175442edbca6d6e15f2"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "922970e316e2c1be40116de54c26163b",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_018/meta.json",
+      "manifest_sha256": "01194ebd32d7736514a5a8ffb6667389ebe70ec5396c42a7a99cc0fe99758892"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "35bbcf84e3a02d95db4c521f00347188",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_019/meta.json",
+      "manifest_sha256": "55db50457b705602d8274314d0593546bbdcba81f15bb9cd23f7946a226f52a0"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "43b20f50329c057b8defe8f7827c287c",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_020/meta.json",
+      "manifest_sha256": "b2c6e4302986a90032bd91206f99ab26295fbf39d4a2dcdabb348fc6a64d5e28"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "5a3f5537d804319fff01043b8660dff0",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_021/meta.json",
+      "manifest_sha256": "fe25ad5d1fa31530c97414810993227f916120f96e7a9ef60e6f53250404b732"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "40cc477f7c6aa4b11cd8a167a6b85d6a",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_022/meta.json",
+      "manifest_sha256": "4d6d470f524caba2205ef5071f54f67d09bf0a46ba0f2ccaa0d060b091a8b2cd"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "276357d7d66a6bc24bb03098ea50889f",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_023/meta.json",
+      "manifest_sha256": "4893e9ea1ef0c18d9a2a9f55afad629b018fcd35953a32043e02f400736429b8"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "baf525ef819170cfb7d3f3b58865fcff",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_024/meta.json",
+      "manifest_sha256": "dcd8c51c2094811d96d4154b8e02cdb0033dbcffd000e67839cf6efac7230962"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "e0922d979a822cc15bb0dc113f5bc3b7",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_025/meta.json",
+      "manifest_sha256": "9498d79472c853142a51ae0084c7a8c53f2ef1bd27b15054069770a3483d0472"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "82bba4372e9085d75ed7184595671c2f",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_026/meta.json",
+      "manifest_sha256": "e7d8a3738b4c9eafc40e1f44d9ed9ec7eb3b99be3ad8d21071a26ef576a7884f"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "d7df4317b673d73ceb3e94f8bf94cfc8",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_027/meta.json",
+      "manifest_sha256": "c582ab6c48dd325e7e6c3ec823297f52c197eec664b151c1450737b86423e331"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "5df20f25c297c7c7b928aafe887736a3",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_028/meta.json",
+      "manifest_sha256": "7c186577e867a7ed370a360472f31544a2c929f7b0460f0620e5b26a346e00f9"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "0977ef4bbf94df91c18b5004c4814921",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_029/meta.json",
+      "manifest_sha256": "f94085d4e5293cff83dfa0c8234ce8b443aac16c8d1b2c0a564a2b5b12851230"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "A",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "def133871e2fcb9b2a60183ae1419fff",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_A/run_030/meta.json",
+      "manifest_sha256": "97573dd77058daf390c535e15054a1b828c83f01dbdd53b9d612d1b75239e71c"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 1,
+      "status": "OK",
+      "trace_id": "22ddb2bf33dee0f0f776c0750f53813c",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_001/meta.json",
+      "manifest_sha256": "cf33448908929d96ed408b805b1875864bec01a72b0317dde80106b6f9a6936f"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 2,
+      "status": "OK",
+      "trace_id": "2eadea2d29fb6d06ca01d53e3928d2e6",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_002/meta.json",
+      "manifest_sha256": "1d0082b560f5ab4db76ede431dca6e6b6d14caa8efeaf2effc0fc7f5f578d7e5"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 3,
+      "status": "OK",
+      "trace_id": "9e7777c38873b4398ed9d7021224edf3",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_003/meta.json",
+      "manifest_sha256": "6f97c0e5b307c29e6ee09bd0eb2c3e2a5788042b948f1e1b3faf8ecb4c57a989"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 4,
+      "status": "OK",
+      "trace_id": "4c50b02f291352f93a330cdd5eab488d",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_004/meta.json",
+      "manifest_sha256": "014d070cf7c1fe3061ffd61f0e59b6822fb77313740fc416ab7aaf978364e637"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 5,
+      "status": "OK",
+      "trace_id": "c9604cad2f5ff46479dc246afdac5903",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_005/meta.json",
+      "manifest_sha256": "4c02592d858de9574d8ff7b2ae0ada1f9aa3acbd25a8fdd8082269bed2663042"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 6,
+      "status": "OK",
+      "trace_id": "c9f38c22a08f93a75a41c4a47d832ac1",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_006/meta.json",
+      "manifest_sha256": "8c03564ce4a43e1cad712e5f2bf4c80207b8491d7a96ac1013062dc68dc74c49"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 7,
+      "status": "OK",
+      "trace_id": "fff1174c3b90b76a390a01410ec1c739",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_007/meta.json",
+      "manifest_sha256": "ebd32095a792386e857af1a08443766d6cba1ae439bd063464fbfab371ae29a7"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 8,
+      "status": "OK",
+      "trace_id": "cd8bfe8280568ba9df96f0f9c78113ab",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_008/meta.json",
+      "manifest_sha256": "d17d9907c33685c574969dfda1de4fe4a1e1864573b13b0a810b4a511a41e048"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 9,
+      "status": "OK",
+      "trace_id": "d098278770589dc43ed1614813caa86d",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_009/meta.json",
+      "manifest_sha256": "682701ee44d4e1eb970af557a98c7c3e057fbdb39f00f0f6b99e67ce76354427"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 10,
+      "status": "OK",
+      "trace_id": "a8aaa8095a458261c4193df98b55d9c8",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_010/meta.json",
+      "manifest_sha256": "72bc6c690453d89df7abe9782dbf8b8174053f0af00b21bef2f00533fa2a819d"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 11,
+      "status": "OK",
+      "trace_id": "8f0fd18d2f0172662370847895e2822c",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_011/meta.json",
+      "manifest_sha256": "65cb7ea37a8bc61d6206afa4feef657fa65801c83bd3a9722bb8757bc02f6026"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 12,
+      "status": "OK",
+      "trace_id": "cae739b731fd7ad7bbbf5f2ff0f07a43",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_012/meta.json",
+      "manifest_sha256": "3ea46174ca486491d4fc91039eb8d281f4813f2ba047f3284b04d2bee537105e"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 13,
+      "status": "OK",
+      "trace_id": "6922f6cd17f224bc28ab919123189f98",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_013/meta.json",
+      "manifest_sha256": "49e8aa86141b561bc06b17e592e1091976c48df226febc5ee6fbdb8ee0d16eba"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 14,
+      "status": "OK",
+      "trace_id": "415e95f08c0d8f84f56c0998aac0c078",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_014/meta.json",
+      "manifest_sha256": "a5cd373e4b8784968cd3d527c670b32100b2da70db30e37ffd85896b2574c607"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 15,
+      "status": "OK",
+      "trace_id": "00d3922955a3759ae9e440d2a216a00e",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_015/meta.json",
+      "manifest_sha256": "5f0dc9c32097afb5afe843dd47ce7db27d94773e0a7e214fef52dd71297454b8"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 16,
+      "status": "OK",
+      "trace_id": "3c0f3734f457c01e1dd2dfb500b0da5b",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_016/meta.json",
+      "manifest_sha256": "c081e1d135a9a8a797722c3df75c87e29ccab6f2db55cac7d72e2949a5515d8a"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 17,
+      "status": "OK",
+      "trace_id": "f6d81aa6b226b3e3564c6ecbf48c8506",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_017/meta.json",
+      "manifest_sha256": "f5cb6868982d79640eff86dde7bdc76d3066c401583614b79bbd4acc2119df2d"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 18,
+      "status": "OK",
+      "trace_id": "7d71364b4cc2c2079e79d61762cd9655",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_018/meta.json",
+      "manifest_sha256": "b1f07df8217c88d28a898636a2860b71a56823c894081b10c960de553d8f16dc"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 19,
+      "status": "OK",
+      "trace_id": "339383ad4d6bc7525c599ad89b74fc12",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_019/meta.json",
+      "manifest_sha256": "f1f345913d74cd7a7bf4a0808697af580fe6a7a10c15795517d64393f6c51f0d"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 20,
+      "status": "OK",
+      "trace_id": "fb677415deffe9629231726efb2ccc8a",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_020/meta.json",
+      "manifest_sha256": "215fb011b860cd36cd454cf87e50df93c9afd30c88065aba6aedd053e9757a1f"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 21,
+      "status": "OK",
+      "trace_id": "e298bb6b5d5e7ee703e3aca25785b8e0",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_021/meta.json",
+      "manifest_sha256": "361c232a09a293baf8f6f4d27f586c1c9f8174995a3b758e0edb8ebf89672f88"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 22,
+      "status": "OK",
+      "trace_id": "8cb27e5b568274914c45d0a7338fdbd4",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_022/meta.json",
+      "manifest_sha256": "c1bfc91d1ebc82cf054d9cc5ea9242bc049724b7be5f901fcc8e0fb49e496a0e"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 23,
+      "status": "OK",
+      "trace_id": "c10f911137b23f4a2e2ab19e04282519",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_023/meta.json",
+      "manifest_sha256": "368a4a7304cc001863be7879ba05072a7ea795551693c2e468abea89f1884efe"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 24,
+      "status": "OK",
+      "trace_id": "bf9ee0d16363504c8d8c3140e111f76c",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_024/meta.json",
+      "manifest_sha256": "d235a3b7c5ba6e473399f13fde199c867667178ed04e651ae2af5ba58c57c06b"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 25,
+      "status": "OK",
+      "trace_id": "092436e1db8944e802f77527142a6193",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_025/meta.json",
+      "manifest_sha256": "87ad929cc66032fbf5d61c68b890ab786a4bf33dea0a081dc2dd4e86809bde64"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 26,
+      "status": "OK",
+      "trace_id": "a97dc98d8388dea9aac473ebd3e59666",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_026/meta.json",
+      "manifest_sha256": "9f4d11aafc6f65bfa623f67ce3b89a6e4e9c490874dbe5d7e243a62aa86847c7"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 27,
+      "status": "OK",
+      "trace_id": "a41906504e4f745da2b40146c070a234",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_027/meta.json",
+      "manifest_sha256": "969eb20ea928b14799a1f681cd238893eaf37cbeb94f67739bc1f8081f5946ad"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 28,
+      "status": "OK",
+      "trace_id": "691903b7fe06707255b0ba1dafc2343a",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_028/meta.json",
+      "manifest_sha256": "44ca377ba15c4fb25d196ba3727029042057313461002c1a3edfe8c09ba4aa7f"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 29,
+      "status": "OK",
+      "trace_id": "f4d69fdfd18dd2753a800120dd984eac",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_029/meta.json",
+      "manifest_sha256": "533752674c7e60dcdf0091ca8b23213a18b92a8f46cd7ead1abc2fc5df01147c"
+    },
+    {
+      "model": "qwen2.5",
+      "build": "B",
+      "rep": 30,
+      "status": "OK",
+      "trace_id": "5e545728544daafb34f03b74c85d2978",
+      "meta_path": "experiments/EXP-02/main/runs/qwen2.5/build_B/run_030/meta.json",
+      "manifest_sha256": "4ba88c689502f1effe6eeb0eaa52ed4a4cb7f57d9b269b01335dbe7e53328630"
+    }
+  ]
+}

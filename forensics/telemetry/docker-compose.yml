@@ -1,0 +1,61 @@
+# Telemetry stack for VM-forensics: OTel Collector + Jaeger.
+#
+# Usage (on VM-forensics, from this folder):
+#   mkdir -p jaeger-exp02-badger
+#   docker compose up -d
+#   (if jaeger-exp02 cannot write to ./jaeger-exp02-badger, give that folder to the
+#    container's user, e.g. sudo chown -R 10001:10001 jaeger-exp02-badger)
+#
+# The collector receives OTLP from VM-victim on port 4318 and forwards every trace
+# to two Jaeger instances over the internal network:
+#   jaeger        in-memory, UI on http://10.20.0.30:16686 (interactive inspection)
+#   jaeger-exp02  persistent Badger storage, UI on http://10.20.0.30:16687
+#                 (the instance used for the EXP-02 campaign and its trace exports)
+#
+# During EXP-02 the jaeger-exp02 container was started with `docker run` on the
+# same network with exactly these settings; it is declared here so the stack can
+# be recreated in one step.
+
+services:
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.111.0
+    command: ["--config=/etc/otelcol-contrib/config.yaml"]
+    volumes:
+      - ./otel-collector-config.yaml:/etc/otelcol-contrib/config.yaml:ro
+    ports:
+      - "4318:4318"   # OTLP HTTP - traces arrive here from VM-victim
+      - "4317:4317"   # OTLP gRPC (optional)
+    depends_on:
+      - jaeger
+      - jaeger-exp02
+    networks:
+      - forensics-net
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.57
+    environment:
+      - COLLECTOR_OTLP_ENABLED=true
+    ports:
+      - "16686:16686"   # Jaeger UI (in-memory)
+    networks:
+      - forensics-net
+
+  jaeger-exp02:
+    image: jaegertracing/all-in-one:1.57
+    container_name: jaeger-exp02
+    environment:
+      - COLLECTOR_OTLP_ENABLED=true
+      - SPAN_STORAGE_TYPE=badger
+      - BADGER_EPHEMERAL=false
+      - BADGER_DIRECTORY_VALUE=/badger/data
+      - BADGER_DIRECTORY_KEY=/badger/key
+    volumes:
+      - ./jaeger-exp02-badger:/badger
+    ports:
+      - "16687:16686"   # Jaeger UI (persistent, EXP-02)
+    networks:
+      - forensics-net
+
+networks:
+  forensics-net:
+    driver: bridge
