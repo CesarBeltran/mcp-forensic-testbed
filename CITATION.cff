@@ -7,10 +7,10 @@ date-released: "2026-12-01"   # TODO: set to the GitHub release date
 license: MIT
 repository-code: "https://github.com/CesarBeltran/mcp-forensic-testbed"
 authors:
-  - family-names: "Beltran"
-    given-names: "Cesar"
+  - family-names: "Beltrán-Hernández"
+    given-names: "Cesar R."
     affiliation: "Universidad El Bosque, Bogotá, Colombia"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add your ORCID
+    orcid: "https://orcid.org/0000-0001-8399-2989"
 keywords:
   - digital forensics
   - Model Context Protocol
@@ -21,15 +21,16 @@ keywords:
   - auditd
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"   # TODO: EXP-02 dataset DOI
+    value: "10.5281/zenodo.24545140"
     description: "EXP-02 evidence dataset (Zenodo)"
 preferred-citation:
   type: article
   title: "Forensic Visibility of Malicious MCP Servers: An Empirical Study Across Agent and Kernel Trust Boundaries"
   authors:
-    - family-names: "Beltran"
-      given-names: "Cesar"
+    - family-names: "Beltrán-Hernández"
+      given-names: "Cesar R."
       affiliation: "Universidad El Bosque, Bogotá, Colombia"
+      orcid: "https://orcid.org/0000-0001-8399-2989"
   year: 2026
   # journal: "Forensic Science International: Digital Investigation"   # TODO after acceptance
   # doi: "10.xxxx/xxxxx"                                                # TODO after acceptance

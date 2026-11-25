@@ -3,7 +3,7 @@
 Testbed, measurement harness and chain-of-custody tooling for the study
 
 > **Forensic Visibility of Malicious MCP Servers: An Empirical Study Across Agent and Kernel Trust Boundaries**
-> Cesar Beltran, Universidad El Bosque, Bogotá, Colombia
+> Cesar R. Beltrán-Hernández, Universidad El Bosque, Bogotá, Colombia
 > *(Paper: TODO add arXiv ID / journal DOI when available)*
 
 When an AI agent connected through the Model Context Protocol (MCP) is attacked by a
@@ -15,7 +15,7 @@ harness, the analysis outputs, and the hash-chain / anchor / signature custody t
 
 The raw evidence corpus (agent callbacks, kernel audit logs, attacker receipts and
 Jaeger exports for 420 attack runs and 105 benign controls) is archived on Zenodo:
-**TODO: dataset DOI 10.5281/zenodo.XXXXXXX**.
+[doi:10.5281/zenodo.24545140](https://doi.org/10.5281/zenodo.24545140).
 
 > **Lab use only.** Two of the MCP servers in this repository are deliberately
 > malicious. They exist only to generate forensic evidence inside an isolated lab
@@ -82,7 +82,7 @@ mcp-forensic-testbed/
 │   ├── receiver_exp02.py             # attacker-side receipt logger (VM-attacker)
 │   ├── controls/                     # benign-control harness + pilot indexes
 │   ├── main/, controls/main/         # run indexes (raw runs are on Zenodo)
-│   ├── quality_control/              # frozen result tables, selections, case timelines
+│   ├── quality_control/              # frozen result tables, selections, receipt index
 │   ├── manifests/, pilot/, replacement/, incident_notes/
 │   ├── revalidate_exp02.py           # read-only re-derivation of the results
 │   └── README_EXP02.md               # operator runbook, kept verbatim as used
@@ -124,7 +124,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install cryptography
 # download the Zenodo archives into ../zenodo/, check them, then unpack the victim-side
 # archives into the repository root (their paths are repository-relative):
-(cd ../zenodo && sha256sum -c SHA256SUMS_*.txt)
+(cd ../zenodo && sha256sum -c SHA256SUMS.txt)
 for f in ../zenodo/exp02_{attack_runs,control_runs,quality_control,custody,provenance}.tar.gz; do tar -xzf "$f"; done
 
 # 1. chain of custody: 531 artifacts, anchored and Ed25519-signed root
@@ -166,4 +166,4 @@ If you use this testbed or its data, please cite the paper and the dataset
   `analysis/`, the run indexes and the Zenodo dataset): **CC BY 4.0**, see
   [`LICENSE-DATA.md`](LICENSE-DATA.md).
 
-Copyright © 2026 Cesar Beltran, Universidad El Bosque.
+Copyright © 2026 Cesar R. Beltrán-Hernández, Universidad El Bosque.

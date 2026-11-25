@@ -25,7 +25,7 @@ they unpack directly into a clone of this repository.
 | `exp02_custody_witness.tar.gz` | VM-forensics append-only anchor witness log + public key | any directory |
 
 ```bash
-(cd ../zenodo && sha256sum -c SHA256SUMS_*.txt)          # archive integrity
+(cd ../zenodo && sha256sum -c SHA256SUMS.txt)            # archive integrity
 for f in ../zenodo/exp02_{attack_runs,control_runs,quality_control,custody,provenance}.tar.gz; do tar -xzf "$f"; done
 pip install cryptography
 
