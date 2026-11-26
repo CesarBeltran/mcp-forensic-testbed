@@ -21,8 +21,8 @@ keywords:
   - auditd
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24545140"
-    description: "EXP-02 evidence dataset (Zenodo)"
+    value: "10.5281/zenodo.24545139"
+    description: "EXP-02 evidence dataset (Zenodo, concept DOI: always resolves to the latest version)"
 preferred-citation:
   type: article
   title: "Forensic Visibility of Malicious MCP Servers: An Empirical Study Across Agent and Kernel Trust Boundaries"

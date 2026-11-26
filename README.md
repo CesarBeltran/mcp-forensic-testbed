@@ -15,7 +15,7 @@ harness, the analysis outputs, and the hash-chain / anchor / signature custody t
 
 The raw evidence corpus (agent callbacks, kernel audit logs, attacker receipts and
 Jaeger exports for 420 attack runs and 105 benign controls) is archived on Zenodo:
-[doi:10.5281/zenodo.24545140](https://doi.org/10.5281/zenodo.24545140).
+[doi:10.5281/zenodo.24545139](https://doi.org/10.5281/zenodo.24545139).
 
 > **Lab use only.** Two of the MCP servers in this repository are deliberately
 > malicious. They exist only to generate forensic evidence inside an isolated lab

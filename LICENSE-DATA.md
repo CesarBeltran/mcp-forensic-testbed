@@ -12,7 +12,7 @@ This covers:
 - `experiments/EXP-02/main/`, `experiments/EXP-02/controls/main/` run indexes and manifests
 - `experiments/EXP-02/manifests/`, `pilot/`, `replacement/`, `incident_notes/`
 - `analysis/tamper_results.md`
-- the EXP-02 evidence dataset archived on Zenodo (https://doi.org/10.5281/zenodo.24545140)
+- the EXP-02 evidence dataset archived on Zenodo (https://doi.org/10.5281/zenodo.24545139)
 
 Copyright (c) 2026 Cesar R. Beltrán-Hernández, Universidad El Bosque.
 
