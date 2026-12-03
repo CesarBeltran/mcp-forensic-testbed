@@ -1,10 +1,15 @@
 # mcp-forensic-testbed
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.02513-b31b1b.svg)](https://arxiv.org/abs/2612.02513)
+[![Dataset](https://img.shields.io/badge/Dataset-Zenodo-blue.svg)](https://doi.org/10.5281/zenodo.24545589)
+[![Software](https://img.shields.io/badge/Software-Zenodo-blue.svg)](https://doi.org/10.5281/zenodo.24591993)
+
 Testbed, measurement harness and chain-of-custody tooling for the study
 
-> **Forensic Visibility of Malicious MCP Servers: An Empirical Study Across Agent and Kernel Trust Boundaries**
+> **Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries**
 > Cesar R. Beltrán-Hernández, Universidad El Bosque, Bogotá, Colombia
-> *(Paper: TODO add arXiv ID / journal DOI when available)*
+>
+> Preprint: [arXiv:2612.02513](https://arxiv.org/abs/2612.02513) (2026).
 
 When an AI agent connected through the Model Context Protocol (MCP) is attacked by a
 malicious MCP server, which evidence does each victim-controlled trust boundary
@@ -14,8 +19,8 @@ agent, the two malicious MCP server builds and the benign control, the campaign
 harness, the analysis outputs, and the hash-chain / anchor / signature custody tools.
 
 The raw evidence corpus (agent callbacks, kernel audit logs, attacker receipts and
-Jaeger exports for 420 attack runs and 105 benign controls) is archived on Zenodo:
-[doi:10.5281/zenodo.24545139](https://doi.org/10.5281/zenodo.24545139).
+Jaeger exports for 420 attack runs and 105 benign controls) is archived on Zenodo (see
+[Research Artifacts](#research-artifacts)).
 
 > **Lab use only.** Two of the MCP servers in this repository are deliberately
 > malicious. They exist only to generate forensic evidence inside an isolated lab
@@ -24,6 +29,19 @@ Jaeger exports for 420 attack runs and 105 benign controls) is archived on Zenod
 > repository adds no new offensive capability. See [Responsible use](#responsible-use).
 
 ---
+
+## Research Artifacts
+
+| Artifact | Reference |
+|---|---|
+| Research paper (preprint) | [arXiv:2612.02513](https://arxiv.org/abs/2612.02513) |
+| Experimental evidence dataset (v1.0.1) | [10.5281/zenodo.24545589](https://doi.org/10.5281/zenodo.24545589) |
+| Archived software (v1.0.0) | [10.5281/zenodo.24591993](https://doi.org/10.5281/zenodo.24591993) |
+
+For reproducibility, use the version-specific dataset and software DOIs above.
+The concept DOIs for all versions are
+[10.5281/zenodo.24545139](https://doi.org/10.5281/zenodo.24545139) (dataset) and
+[10.5281/zenodo.24591992](https://doi.org/10.5281/zenodo.24591992) (software).
 
 ## The experiment in one paragraph
 
@@ -117,12 +135,17 @@ mcp-forensic-testbed/
 
 ### Verify the published evidence (no lab needed)
 
+For the archived software corresponding to the study, use the v1.0.0 Zenodo
+record in [Research Artifacts](#research-artifacts). The commands below use a
+clone of the GitHub repository.
+
 ```bash
 git clone https://github.com/CesarBeltran/mcp-forensic-testbed.git
 cd mcp-forensic-testbed
 python3 -m venv .venv && source .venv/bin/activate
 pip install cryptography
-# download the Zenodo archives into ../zenodo/, check them, then unpack the victim-side
+# download the dataset v1.0.1 archives (see Research Artifacts) into ../zenodo/,
+# check them, then unpack the victim-side
 # archives into the repository root (their paths are repository-relative):
 (cd ../zenodo && sha256sum -c SHA256SUMS.txt)
 for f in ../zenodo/exp02_{attack_runs,control_runs,quality_control,custody,provenance}.tar.gz; do tar -xzf "$f"; done
@@ -156,8 +179,14 @@ procedure, versions and model digests are in [REPRODUCIBILITY.md](REPRODUCIBILIT
 
 ## Citation
 
-If you use this testbed or its data, please cite the paper and the dataset
-(see [`CITATION.cff`](CITATION.cff)).
+If you use this testbed or its data, please cite the preprint and the relevant
+research artifacts using the version-specific DOIs in [Research Artifacts](#research-artifacts).
+
+Beltrán-Hernández, C. R. (2026). *Forensic Visibility of Malicious Model Context
+Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries*.
+arXiv:2612.02513. https://arxiv.org/abs/2612.02513
+
+Software citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## License
 
