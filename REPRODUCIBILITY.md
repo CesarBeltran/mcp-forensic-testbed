@@ -8,6 +8,18 @@ kept for provenance and must **not** be used to score EXP-02.
 
 ---
 
+## Published research artifacts
+
+- Paper (preprint): [10.48550/arXiv.2612.02513](https://doi.org/10.48550/arXiv.2612.02513)
+- Evidence dataset (v1.0.1): [10.5281/zenodo.24545589](https://doi.org/10.5281/zenodo.24545589)
+- Archived software (v1.0.0): [10.5281/zenodo.24591993](https://doi.org/10.5281/zenodo.24591993)
+
+For exact reproduction of EXP-02, use the version-specific software and dataset
+archives above, rather than assuming the current GitHub branch is identical to
+the archived release. Download the dataset archives and `SHA256SUMS.txt` into
+`../zenodo/` relative to the extracted software repository root before running
+the verification commands below.
+
 ## 1. Verify the published evidence (no lab required)
 
 All Zenodo archives use repository-relative paths for the victim-side evidence, so
